@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2027-01-02T09:29:22.618Z",
+  "updatedAt": "2027-01-02T19:02:10.474Z",
   "articles": [
+    {
+      "sourceId": "the-hindu-ap",
+      "sourceName": "The Hindu — Andhra Pradesh",
+      "category": "politics",
+      "language": "en",
+      "title": "102 railway recruits receive appointment letters at Rozgar Mela",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/102-railway-recruits-receive-appointment-letters-at-rozgar-mela/article71884451.ece",
+      "realLink": "https://www.thehindu.com/news/national/andhra-pradesh/102-railway-recruits-receive-appointment-letters-at-rozgar-mela/article71884451.ece",
+      "summary": "Pemmasani urges youth to pursue innovative ideas and explore entrepreneurship",
+      "image": "https://picsum.photos/seed/409/640/360",
+      "publishedAt": "2027-01-02T16:43:17.000Z",
+      "titleTe": "102 railway recruits receive appointment letters at Rozgar Mela",
+      "summaryEn": "Pemmasani urges youth to pursue innovative ideas and explore entrepreneurship",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.473Z"
+    },
     {
       "sourceId": "gn-nri-achievements",
       "sourceName": "Google News — NRI Achievements",
@@ -12,37 +30,34 @@
       "summary": "Elephant Rescued at Sea, Ancient Human Fossils & Indian-American Achievers | World Weekend  New India Abroad",
       "image": "https://picsum.photos/seed/86/640/360",
       "publishedAt": "2027-01-02T08:08:01.000Z",
-      "titleTe": "సముద్రంలో దొరికిన ఏనుగు, ప్రాచీన మానవ అస్తిత్వాలు & భారత-అమెరికన్ల విజయాలు",
-      "summaryEn": "The article highlights various achievements including the rescue of an elephant at sea and ancient human fossils, along with notable Indian-American individuals.",
-      "summaryTe": "ఈ వ్యాసంలో సముద్రంలో దొరికిన ఏనుగు, ప్రాచీన మానవ అస్తిత్వాలు మరియు ప్రముఖ భారత-అమెరికనుల విజయాలను విశేషించి ఉంది. ఈ అంశాలు ప్రత్యేకంగా చర్చించబడ్డాయి.",
-      "relevanceScore": 5,
-      "tags": [
-        "elephant rescue",
-        "fossils",
-        "Indian-American",
-        "achievements"
-      ],
-      "processedAt": "2027-01-02T09:28:58.948Z"
-    },
-    {
-      "sourceId": "the-hindu-ap",
-      "sourceName": "The Hindu — Andhra Pradesh",
-      "category": "politics",
-      "language": "en",
-      "title": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece",
-      "realLink": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece",
-      "summary": "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases, says Atul Singh",
-      "image": "https://picsum.photos/seed/225/640/360",
-      "publishedAt": "2027-01-01T22:07:16.000Z",
-      "titleTe": "ACB ఏఐను ఉపయోగించి అవినీతి అధికారుల బెన్నామీల ఆస్తులను ట్రాక్ చేయనుంది",
-      "summaryEn": "The ACB is utilizing AI to track assets held by benami associates of corrupt officials, with a conviction rate of 51.6%.",
-      "summaryTe": "అవినీతి అధికారుల బెన్నామీ సహायकుల వద్ద ఉన్న ఆస్తులను ACB AI ఉపయోగించి ట్రాక్ చేయనుంది. 2026లో ఈ కేసుల తీర్పు రేటు 51.6% కు పెరిగింది.",
+      "titleTe": "సముద్రంలో ఈల భాగంగా, పురాతన మానవ చప్పారాలు మరియు భారత-అమెరికన్ సక్సెస్",
+      "summaryEn": "The article highlights an elephant rescue at sea along with notable achievements of Indian-Americans.",
+      "summaryTe": "ఈ ఆర్టికల్ సముద్రంలో ఈల ఒకటి మోసి, భారత-అమెరికన్ సాధనలను గుర్తించి ఉంటుంది. ఇది దృశ్యమానం మరియు సాధనామాదాన్ని ప్రేరేపిస్తుంది.",
       "relevanceScore": 6,
       "tags": [
-        "Politics"
+        "elephant",
+        "achievements",
+        "NRI"
       ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
+    },
+    {
+      "sourceId": "gn-tollywood-latest",
+      "sourceName": "Google News — Tollywood Latest",
+      "category": "entertainment",
+      "language": "en",
+      "title": "2026 Tollywood Rewind: A Year Of Blockbusters, Big Announcements And Celebrations - Telugu Filmnagar",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaC15dEdZOG9HOVM1MWQ5Mkg1bkdzRE5IRlZtUU5sZG4tczBvSk4wQ0RBZUE1VG5zVGJ3bEcyRUszYy10a0trRHVraDBMRWhERUs2dmdZeFluYkI5TnN2ZGZoeG5tWi16dnNSMkx0LVh4VHpYd2JBeHJoN21FMGNpbFN2VkRPZGh0X3dlcjU5RVFnTEw1RkpONjJMSFdiUTlDdW1mUlRQWEJjaDZQMGt3YUo5eW9TcGZDLWJMTWI2YjI?oc=5",
+      "realLink": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaC15dEdZOG9HOVM1MWQ5Mkg1bkdzRE5IRlZtUU5sZG4tczBvSk4wQ0RBZUE1VG5zVGJ3bEcyRUszYy10a0trRHVraDBMRWhERUs2dmdZeFluYkI5TnN2ZGZoeG5tWi16dnNSMkx0LVh4VHpYd2JBeHJoN21FMGNpbFN2VkRPZGh0X3dlcjU5RVFnTEw1RkpONjJMSFdiUTlDdW1mUlRQWEJjaDZQMGt3YUo5eW9TcGZDLWJMTWI2YjI?oc=5",
+      "summary": "2026 Tollywood Rewind: A Year Of Blockbusters, Big Announcements And Celebrations  Telugu Filmnagar",
+      "image": "https://picsum.photos/seed/492/640/360",
+      "publishedAt": "2027-01-02T06:10:56.000Z",
+      "titleTe": "2026 Tollywood Rewind: A Year Of Blockbusters, Big Announcements And Celebrations - Telugu Filmnagar",
+      "summaryEn": "2026 Tollywood Rewind: A Year Of Blockbusters, Big Announcements And Celebrations  Telugu Filmnagar",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.473Z"
     },
     {
       "sourceId": "yt-varandaa",
@@ -55,35 +70,34 @@
       "summary": "",
       "image": "https://picsum.photos/seed/245/640/360",
       "publishedAt": "2027-01-01T15:21:53.000Z",
-      "titleTe": "మీరు తెలుసుకుంటే తెలుసుకుంటారు",
-      "summaryEn": "An unspecified article with no additional information provided.",
-      "summaryTe": "ఈ ఆర్టికల్ గురించిన ఏమైనా సమాచారం లేదు.",
-      "relevanceScore": 1,
-      "tags": [
-        "general"
-      ],
-      "processedAt": "2027-01-02T09:29:22.617Z"
+      "titleTe": "if you know you know",
+      "summaryEn": "",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.474Z"
     },
     {
-      "sourceId": "gn-tollywood-latest",
-      "sourceName": "Google News — Tollywood Latest",
-      "category": "entertainment",
+      "sourceId": "gn-india-us-relations",
+      "sourceName": "Google News — India-US",
+      "category": "america",
       "language": "en",
-      "title": "No place for Tollywood? - The Hans India",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TV09lTEVZNl8yaWs2TEtMQjlhNDhnZG5zNE95eEVjejlpNkVDd1ZnWVZtTDZCTzFPNllaTkpaNGFjMzlLSEtYTnREbHcyUW1CT01ISXlqNmF4RmpleFM2cjdJVUxxNk55VmlPN3Bhdy1jd3hD0gF6QVVfeXFMTmJVMXZhekZuNU5pcVRqQ0ZwUFJBS2oydDZVN1o5YV8yQVJRVEtsanFhMHlTZkZ1TVI0Vm1qd1ZGdmJlWGhYZGVuWDFZa2NUVlpZbW9SMzh5XzNZOG42Qjh2Vm1Mb09MQVNXSTV2T09TUkJneFFlRUVVa2c?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TV09lTEVZNl8yaWs2TEtMQjlhNDhnZG5zNE95eEVjejlpNkVDd1ZnWVZtTDZCTzFPNllaTkpaNGFjMzlLSEtYTnREbHcyUW1CT01ISXlqNmF4RmpleFM2cjdJVUxxNk55VmlPN3Bhdy1jd3hD0gF6QVVfeXFMTmJVMXZhekZuNU5pcVRqQ0ZwUFJBS2oydDZVN1o5YV8yQVJRVEtsanFhMHlTZkZ1TVI0Vm1qd1ZGdmJlWGhYZGVuWDFZa2NUVlpZbW9SMzh5XzNZOG42Qjh2Vm1Mb09MQVNXSTV2T09TUkJneFFlRUVVa2c?oc=5",
-      "summary": "No place for Tollywood?  The Hans India",
-      "image": "https://picsum.photos/seed/716/640/360",
-      "publishedAt": "2026-12-31T22:12:01.000Z",
-      "titleTe": "టాలీవుడ్‌కు స్థానం లేనాటికి?",
-      "summaryEn": "An article questioning the diminishing space for Tollywood in the entertainment landscape.",
-      "summaryTe": "ఈ వ్యాసం టాలీవుడ్‌కు మానసికంగా స్థానం లేకపోవడంపై ప్రశ్నిస్తుంది. తద్వారా పరిశ్రమలో మనసు మారుతోంది.",
-      "relevanceScore": 7,
+      "title": "From Knesset Ovations to Empty Chairs: Why India’s Foreign Policy Faces Strategic Irrelevance in 2026 - Frontline Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOGNsNFA0UjhFOU9hRkxSMVZ3eEcwWVgwSkhsZ0JDSFBwLWZsWmVoTXl3M1R4cXp3VGFLMVczN2x1TmJVeGV5aWs5OUFIN1ZIWDM0ZWdyTXIyMTYwMTdqZGkwVno2OUVxY2lkeDRtMmtJTWczY2poWFg0SUNtcG4wSVppMzFla1l4X1ozWXYwam51bEtiWGRHaVBzd3laM1h1SWRkQmFQM3dhM19ZRHRQX1I1cFA3c2JmM1NJ0gHCAUFVX3lxTE55M01RMGVDLW51SF9nNEtVbjJDb3JJLVotaFc4UG0tQThTQzJEbElvSkQxdjdseFNqMFI1Z1dDaVdNSTNHMFlOajl2QlFHeE9JZjJuenB3bXNxcW5oRVJfRlN0X3U1OFV5OF9yOThzenBfZGVxR2gzbGQzSHMwdXVBWTJQVmd3TzBreHI2Ul9YbnFOM0l3QU5kZjFlTVEzYzcyUk5zSE12dzN0SUZnak1EQlp4Sm5JNTlmSi1VR0ZXZEJB?oc=5",
+      "realLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOGNsNFA0UjhFOU9hRkxSMVZ3eEcwWVgwSkhsZ0JDSFBwLWZsWmVoTXl3M1R4cXp3VGFLMVczN2x1TmJVeGV5aWs5OUFIN1ZIWDM0ZWdyTXIyMTYwMTdqZGkwVno2OUVxY2lkeDRtMmtJTWczY2poWFg0SUNtcG4wSVppMzFla1l4X1ozWXYwam51bEtiWGRHaVBzd3laM1h1SWRkQmFQM3dhM19ZRHRQX1I1cFA3c2JmM1NJ0gHCAUFVX3lxTE55M01RMGVDLW51SF9nNEtVbjJDb3JJLVotaFc4UG0tQThTQzJEbElvSkQxdjdseFNqMFI1Z1dDaVdNSTNHMFlOajl2QlFHeE9JZjJuenB3bXNxcW5oRVJfRlN0X3U1OFV5OF9yOThzenBfZGVxR2gzbGQzSHMwdXVBWTJQVmd3TzBreHI2Ul9YbnFOM0l3QU5kZjFlTVEzYzcyUk5zSE12dzN0SUZnak1EQlp4Sm5JNTlmSi1VR0ZXZEJB?oc=5",
+      "summary": "From Knesset Ovations to Empty Chairs: Why India’s Foreign Policy Faces Strategic Irrelevance in 2026  Frontline Magazine",
+      "image": "https://picsum.photos/seed/892/640/360",
+      "publishedAt": "2027-01-01T06:47:32.000Z",
+      "titleTe": "భారత విదేశీ విధానం 2026 లో వ్యూహాత్మక నిరుపయోగం ఎదుర్కోవడంపై",
+      "summaryEn": "India's foreign policy may face strategic irrelevance by 2026 due to changing global dynamics.",
+      "summaryTe": "2026 నాటికి భారత విదేశీ విధానం వ్యూహాత్మక నిరుపయోగానికి గురியாகే అవకాశం ఉంది. కొత్త అంతర్జాతీయ పరిస్థితుల కారణంగా ఇది జరుగుతోంది.",
+      "relevanceScore": 6,
       "tags": [
-        "Tollywood",
-        "Entertainment"
+        "foreign policy",
+        "India",
+        "2026"
       ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
     },
     {
       "sourceId": "gn-telugu-nri-usa",
@@ -96,16 +110,16 @@
       "summary": "TANA celebrates 50 years of bringing Telugu-speaking people together in North America  NewsMeter",
       "image": "https://picsum.photos/seed/909/640/360",
       "publishedAt": "2026-12-31T12:52:54.000Z",
-      "titleTe": "TANA 50 సంవత్సరాలు ఉత్తర అమెరికాలో తెలుగు మాట్లాడే ప్రజలను కలిసి పండిస్తున్నది",
-      "summaryEn": "The Telugu Association of North America (TANA) celebrates 50 years of uniting Telugu-speaking individuals in North America.",
-      "summaryTe": "తెలుగు అసోసియేషన్ ఆఫ్ నార్త్ అమెరికా (టానా) ఉత్తర అమెరికాలో తెలుగు మాట్లాడే వ్యక్తులను కలుపుతున్న 50 సంవత్సరాల వేడుకలను జరుపుకుంటోంది. ఈ సంస్థ వంతెన ప్రయోజనాలను అందిస్తోంది.",
+      "titleTe": "తానా 50 సంవత్సరాలుగా ఉత్తర అమెరికాలో తెలుగు మాట్లాడే ప్రజలను కలుపుతుంది",
+      "summaryEn": "TANA marks its 50 years of fostering community among Telugu speakers in North America.",
+      "summaryTe": "తానా ఉత్తర అమెరికాలో తెలుగు మాట్లాడే ప్రజల మధ్య సమాజాన్ని ప్రోత్సహించే 50 సంవత్సరాలను జరుపుకుంటోంది. ఇది తెలుగు భాష, సాంస్కృతిక నేపథ్యంలో అండర్ నాటింగ్ ఇవ్వాలని ఉద్దేశించింది.",
       "relevanceScore": 10,
       "tags": [
         "TANA",
         "Telugu",
-        "North America"
+        "community"
       ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
     },
     {
       "sourceId": "gn-tollywood-latest",
@@ -118,16 +132,12 @@
       "summary": "Tollywood (Telugu) Box Office Collection & Verdicts 2026  Koimoi",
       "image": "https://picsum.photos/seed/428/640/360",
       "publishedAt": "2026-12-31T09:01:04.000Z",
-      "titleTe": "Tollywood (తెలుగు) బాక్స్ ఆఫీస్ సేకరణ & తీర్పులు 2026",
-      "summaryEn": "Overview of box office collections and verdicts for Telugu films in 2026.",
-      "summaryTe": "2026లో తెలుగు సినిమాలకు సంబంధించిన బాక్స్ ఆఫీస్ సేకరణలు మరియు తీర్పుల సమీక్ష. ఇది ఇండస్ట్రీని ఎవరు ప్రభావితం చేస్తున్నారో తెలియజేస్తుంది.",
-      "relevanceScore": 8,
-      "tags": [
-        "Tollywood",
-        "Box Office",
-        "Movies"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
+      "titleTe": "Tollywood (Telugu) Box Office Collection & Verdicts 2026 - Koimoi",
+      "summaryEn": "Tollywood (Telugu) Box Office Collection & Verdicts 2026  Koimoi",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.473Z"
     },
     {
       "sourceId": "gn-indian-techies-usa",
@@ -140,16 +150,16 @@
       "summary": "Ro Khanna seeks ban on frontier AI development  Social News XYZ",
       "image": "https://picsum.photos/seed/751/640/360",
       "publishedAt": "2026-12-31T03:45:06.000Z",
-      "titleTe": "రో ఖన్నా ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ అభివృద్ధిపై నిషేధం కోరుతున్నారు",
-      "summaryEn": "Ro Khanna has called for a ban on the development of frontier AI.",
-      "summaryTe": "రో ఖన్నా ఆధునిక ఆర్టిఫిషియల్ ఇంటెలిజెన్స్ అభివృద్ధిపై నిషేధం కోరారు. ఈ అభివృద్ధి ఒక కీలకమైన చర్చనీయాంశంగా మారుతోంది.",
-      "relevanceScore": 5,
+      "titleTe": "రో ఖన్నా ఫ్రంటియర్ AI అభివృద్ధిపై నిషేధం కోరాడు",
+      "summaryEn": "Ro Khanna calls for a ban on frontier AI development due to ethical concerns.",
+      "summaryTe": "రో ఖన్నా నైతిక ఆందోళనల కారణంగా ఫ్రంటియర్ AI అభివృద్ధిపై నిషేధం కోరుతున్నారు. విడుదలకు ముందు దీని గొప్ప ప్రభావం అవసరం.",
+      "relevanceScore": 7,
       "tags": [
         "AI",
-        "technology",
-        "USA"
+        "Ro Khanna",
+        "technology"
       ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
     },
     {
       "sourceId": "gn-tollywood-latest",
@@ -162,36 +172,12 @@
       "summary": "Tollywood 2026 Complete Report  Telugu360",
       "image": "https://picsum.photos/seed/748/640/360",
       "publishedAt": "2026-12-31T03:25:03.000Z",
-      "titleTe": "Tollywood 2026 పూర్తిస్థాయి నివేదిక",
-      "summaryEn": "A comprehensive report on Tollywood's happenings in 2026.",
-      "summaryTe": "2026లో టాలీవుడ్‌లో జరిగే విషయాలపై పూర్తిస్థాయి నివేదిక ఇది. సినిమా పరిశ్రమలో ఏం జరుగుతున్నదీ పంచనుంది.",
-      "relevanceScore": 8,
-      "tags": [
-        "Tollywood",
-        "Reports"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
-    },
-    {
-      "sourceId": "gn-h1b-visa",
-      "sourceName": "Google News — H-1B Visa",
-      "category": "america",
-      "language": "en",
-      "title": "USCIS Makes Critical Announcements For The Upcoming H1B Cap Season - Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTzZVUG16UHBRc3N1dFJseXNrc0swbGZmcjNtVzJucmJFXzZRaG1pdmZNU1dNY0ZkaUd3WkdscktYZUZvUUY0NkNRbXY0bWlmSlFEekZfeW1UcUw2MGozZmpMbG5hNjMzUUdJVUgtLThOem1JMDhNNW5tQ2RWQnRQSXhZUENSYnNwa1hTdEV5QS15V2hQQU1KU08tVzlFQlkwRkwyc2NvWkRZa2ZwNVYzZVBaNDN0aFZNVGp0TzhmN1g1ZzNRQmFBS2dB?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTzZVUG16UHBRc3N1dFJseXNrc0swbGZmcjNtVzJucmJFXzZRaG1pdmZNU1dNY0ZkaUd3WkdscktYZUZvUUY0NkNRbXY0bWlmSlFEekZfeW1UcUw2MGozZmpMbG5hNjMzUUdJVUgtLThOem1JMDhNNW5tQ2RWQnRQSXhZUENSYnNwa1hTdEV5QS15V2hQQU1KU08tVzlFQlkwRkwyc2NvWkRZa2ZwNVYzZVBaNDN0aFZNVGp0TzhmN1g1ZzNRQmFBS2dB?oc=5",
-      "summary": "USCIS Makes Critical Announcements For The Upcoming H1B Cap Season  Legal 500",
-      "image": "https://picsum.photos/seed/864/640/360",
-      "publishedAt": "2026-12-30T23:28:59.000Z",
-      "titleTe": "USCIS H1B వార్షిక షరతులపై కీలక ప్రకటనలు చేసింది",
-      "summaryEn": "USCIS has made important announcements regarding the upcoming H1B cap season.",
-      "summaryTe": "USCIS రాబోయే H1B కేప్ సీజన్‌కి సంబంధించిన కీలక ప్రకటనలు చేసింది. ఇది భారతీయ అభ్యర్థులకు ముఖ్యమైనది.",
+      "titleTe": "Tollywood 2026 Complete Report - Telugu360",
+      "summaryEn": "Tollywood 2026 Complete Report  Telugu360",
+      "summaryTe": "",
       "relevanceScore": 5,
-      "tags": [
-        "America",
-        "H1B Visa"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.473Z"
     },
     {
       "sourceId": "gn-tollywood-latest",
@@ -204,16 +190,12 @@
       "summary": "Tollywood box office report 2026: 'The Raja Saab', 'Ranabaali' and 'The Paradise' struggle as rising budg  The Times of India",
       "image": "https://picsum.photos/seed/749/640/360",
       "publishedAt": "2026-12-30T08:56:00.000Z",
-      "titleTe": " tollywood బాక్స్ ఆఫీస్ నివేదిక 2026: 'ది రజా సాహబ్', 'రనబాలీ' మరియు 'ది పారడైస్' చెదిరి పోయే అంచనాలు",
-      "summaryEn": "'The Raja Saab', 'Ranabaali', and 'The Paradise' are struggling at the box office due to rising budgets in Tollywood.",
-      "summaryTe": "'ది రజా సాహబ్', 'రనబాలీ', మరియు 'ది పారడైస్' వారి పెరుగుతున్న బిడ్డ కారణంగా టాలీవుడ్ బాక్స్ ఆఫీస్‌లో యుద్ధాన్ని ఎదుర్కొంటున్నాయి. మంచి ఫలితం రాక పోవడం వల్ల అన్నీ రంగాలని బలవంతంగా తట్టుకుంటున్నాయి.",
-      "relevanceScore": 9,
-      "tags": [
-        "Tollywood",
-        "Box Office",
-        "Movies"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
+      "titleTe": "Tollywood box office report 2026: 'The Raja Saab', 'Ranabaali' and 'The Paradise' struggle as rising budg - The Times of India",
+      "summaryEn": "Tollywood box office report 2026: 'The Raja Saab', 'Ranabaali' and 'The Paradise' struggle as rising budg  The Times of India",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.473Z"
     },
     {
       "sourceId": "gn-indian-techies-usa",
@@ -226,37 +208,16 @@
       "summary": "US visa fraud: Silicon Valley CEO has an Odisha link | The Morning Standard - newspaper  Magzter",
       "image": "https://picsum.photos/seed/94/640/360",
       "publishedAt": "2026-12-30T07:07:53.000Z",
-      "titleTe": "అమెరికాలో ఓడిశా అనుబంధం కలిగిన సిలికాన్ వ్యాలీ CEO US వీసా దోపిడి",
-      "summaryEn": "A CEO in Silicon Valley has been linked to a visa fraud case involving Odisha.",
-      "summaryTe": "ఓడిశాతో సంబంధం కలిగిన ఒక CEO అమెరికా వీసా దోపిడి కేసుతో అనుసంధానమైనట్లు సమాచారం ఉంది. ఈ మాలిన్యానికి సంబంధించిన కేసులు పెరుగుతున్నాయి.",
-      "relevanceScore": 5,
+      "titleTe": "US వీసా మోసంలో ఒక ఒడిషా లింక్ ఉన్న సిలికన్ వ్యాలీ CEO",
+      "summaryEn": "A Silicon Valley CEO has been linked to US visa fraud involving an Odisha connection.",
+      "summaryTe": "ఒక సిలికన్ వ్యాలీ CEO ఒడిషాతో సంబంధమున్న US వీసా మోసానికి గురయ్యాడు. ఇది దేశంలో మోసాలకు సంబంధించి విషయాలను బహిర్గతం చేస్తుంది.",
+      "relevanceScore": 8,
       "tags": [
-        "visa",
-        "fraud",
-        "USA"
+        "US",
+        "visa fraud",
+        "Odisha"
       ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
-    },
-    {
-      "sourceId": "gn-telangana-revanth",
-      "sourceName": "Google News — Telangana Revanth",
-      "category": "politics",
-      "language": "en",
-      "title": "Telangana: Congress workers attempt to lay siege to BJP headquarters in Nempally - https://www.indiagazette.com/",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU2lHUjJ5V0dsb09jYU9LelAyekxYU3Z5Q0NjYWhGQWpDT1hqTi1MaFZodVk0bi0tRzJVaXlCRHJtdmpNLVBVeTJpbFJUcXZXcFZHT1gzNlFLVVpYS2FuTUVQUXo1NmFQekR0RWJJTW9VZWlyRmh1dnVxNnBYX2VZa25VZEV3WEhrX296SENfOHJIaE9GOEN5YWNfNWNZcFdUcVVWamltT1VTX04xZ21Cb0NPSEUxdTFKTHlLVGw1UVQ?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU2lHUjJ5V0dsb09jYU9LelAyekxYU3Z5Q0NjYWhGQWpDT1hqTi1MaFZodVk0bi0tRzJVaXlCRHJtdmpNLVBVeTJpbFJUcXZXcFZHT1gzNlFLVVpYS2FuTUVQUXo1NmFQekR0RWJJTW9VZWlyRmh1dnVxNnBYX2VZa25VZEV3WEhrX296SENfOHJIaE9GOEN5YWNfNWNZcFdUcVVWamltT1VTX04xZ21Cb0NPSEUxdTFKTHlLVGw1UVQ?oc=5",
-      "summary": "Telangana: Congress workers attempt to lay siege to BJP headquarters in Nempally  https://www.indiagazette.com/",
-      "image": "https://picsum.photos/seed/894/640/360",
-      "publishedAt": "2026-12-30T05:36:00.000Z",
-      "titleTe": "తెలంగాణ: కాంగ్రెస్ కార్మికులు BJP ప్రధాన కార్యాలయానికి లయ సీజు ప్రయత్నం",
-      "summaryEn": "Congress workers in Telangana attempted to lay siege to the BJP headquarters in Nempally.",
-      "summaryTe": "తెలంగాణలో కాంగ్రెస్ పార్టీ కార్యకర్తలు Nempallyలో BJP ప్రధాన కార్యాలయంపై తిరుగుబాటు చేశారు. రాజకీయ వర్గాల మధ్య ఈ చర్చ తీవ్రత పొందుతోంది.",
-      "relevanceScore": 5,
-      "tags": [
-        "Politics",
-        "Telangana"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
     },
     {
       "sourceId": "gn-india-us-relations",
@@ -269,16 +230,16 @@
       "summary": "U.S.-India relations in 2026: From shared ambitions to managing differences  The American Bazaar",
       "image": "https://picsum.photos/seed/169/640/360",
       "publishedAt": "2026-12-30T00:57:47.000Z",
-      "titleTe": "2026లో అమెరికా-భారత సంబంధాలు: పంచుకోవడంలో పంచదారలు మరియు భేదాలను నిర్వహించడం",
-      "summaryEn": "The article discusses U.S.-India relations in 2026, focusing on shared ambitions and managing differences.",
-      "summaryTe": "2026లో అమెరికా-భారత సంబంధాలను పంచుకునే ఆశలు మరియు భేదాలను నిర్వహించడం గురించి ఈ ఆర్టికల్ చర్చిస్తుంది. ఇది రెండు దేశాల మధ్య సమగ్ర అంశాలను సమీక్షిస్తోంది.",
-      "relevanceScore": 5,
+      "titleTe": "2026 లో అమెరికా-భారత సంబంధాలు: మధ్యలో పోటీపై",
+      "summaryEn": "The U.S.-India relationship in 2026 will involve both shared ambitions and management of differences.",
+      "summaryTe": "2026 లో అమెరికా-భారత సంబంధాలు మంచి లక్ష్యాలను మరియు వ్యత్యాసాలను సమర్థవంతంగా నిర్వహించడంలో ఉన్నాయని చర్చించబడుతుంది. రెండు దేశాలలో పరస్పర ప్రయోజనాలపై దృష్టి ఉంటుంది.",
+      "relevanceScore": 6,
       "tags": [
+        "US",
         "India",
-        "USA",
         "relations"
       ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
     },
     {
       "sourceId": "gn-india-us-relations",
@@ -291,59 +252,16 @@
       "summary": "New Delhi must look beyond Donald Trump. The long game is with Washington  ThePrint",
       "image": "https://picsum.photos/seed/771/640/360",
       "publishedAt": "2026-12-29T14:25:26.000Z",
-      "titleTe": "న్యూ ఢిల్లీ డొనాల్డ్ ట్రంప్‌ను దాటి చూడాలి: వాషింగ్ట‌న్ గురించి అంతరంగం",
-      "summaryEn": "The article suggests that New Delhi must look beyond Donald Trump to focus on long-term relations with Washington.",
-      "summaryTe": "న్యూ ఢిల్లీ డొనాల్డ్ ట్రంప్‌ని దాటించి వాషింగ్టన్‌తో దీర్ఘకాలిక సంబంధాలపై దృష్టిని కేంద్రీభవించాలి అనే సూచన చేశారు. ఇది ఉదుత్తమ విదేశీ విధానానికి దారితీస్తుంది.",
-      "relevanceScore": 4,
+      "titleTe": "న్యూఢిల్లీ డొనాల్డ్ ట్రంప్ పై దృష్టి సారించాలి",
+      "summaryEn": "India needs to move beyond Donald Trump in its long-term strategic relationships with Washington.",
+      "summaryTe": "ఇండియా వాషింగ్టన్ తో తన దీర్ఘకాలిక వ్యూహాత్మక సంబంధాలలో డొనాల్డ్ ట్రంప్ పై దృష్టి మరల్చాలి. ఇది దేశానికి అంతర్గతంగా మంచిది.",
+      "relevanceScore": 5,
       "tags": [
-        "politics",
         "India",
-        "USA"
+        "Trump",
+        "Washington"
       ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
-    },
-    {
-      "sourceId": "gn-indian-techies-usa",
-      "sourceName": "Google News — Indian tech in USA",
-      "category": "america",
-      "language": "en",
-      "title": "Indian-origin tech executive faces jail term in US visa case - News Today",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcUZKOVVBaERGbTFnUnBVaFJZbkRSU2pmZHV2eVk0eEhvWFRGZ2lkQ0tDd0ZxbC05Rm5hWEtSV1R4YnlvMDI3YWdGQ1B2Zno2bTJHc0FVVldIampNdEVIMTM0SDhXblFseUxGRDk1T01qS3E4Y0FQYTc1ZEFGdnd0dHdvN0Zua2xybjhGZFdrM1B1dHhXVklGUHpaQWxaZw?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcUZKOVVBaERGbTFnUnBVaFJZbkRSU2pmZHV2eVk0eEhvWFRGZ2lkQ0tDd0ZxbC05Rm5hWEtSV1R4YnlvMDI3YWdGQ1B2Zno2bTJHc0FVVldIampNdEVIMTM0SDhXblFseUxGRDk1T01qS3E4Y0FQYTc1ZEFGdnd0dHdvN0Zua2xybjhGZFdrM1B1dHhXVklGUHpaQWxaZw?oc=5",
-      "summary": "Indian-origin tech executive faces jail term in US visa case  News Today",
-      "image": "https://picsum.photos/seed/349/640/360",
-      "publishedAt": "2026-12-29T10:09:30.000Z",
-      "titleTe": "భారత ప్రధాని అమెరికాలో వీసా కేసులో బాలికాదితో జైలుకు తేలుతోంది",
-      "summaryEn": "An Indian-origin tech executive is facing a potential jail term for a visa fraud case in the U.S.",
-      "summaryTe": "ఒక భారతీయ మూలానికి చెందిన టెక్ ఎగ్జిక్యూటివ్ అమెరికాలో ఉత్పన్నమైన వీసా దోపిడి కేసులో జైలుకు తనిఖీ చేయబోతున్నారు. ఈ కేసు ప్రాధమికంగా చర్చించబడుతోంది.",
-      "relevanceScore": 6,
-      "tags": [
-        "visa",
-        "fraud",
-        "USA"
-      ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
-    },
-    {
-      "sourceId": "gn-telangana-revanth",
-      "sourceName": "Google News — Telangana Revanth",
-      "category": "politics",
-      "language": "en",
-      "title": "Telangana’s Growth Push Raises Concerns Over Land and Water - Frontline Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcEk2czJpM2lQTkRYMmQ3YzJjLUN4bm9RWlpXQ1FXR1duakVQVnJSNC10WXFvcFpFb2VFZ2p5SGdReVIwV0hSV3lDaWdiOUIyTzNmSGFmZEoyWUlpaE5kUUpMTnRFdmM3d19fT1piSjJkU3lDSVRXcWVJc25OMmhvbEhvbGxXUTdWeEtOeXlJR2ZCZTRtNUdLWnJPbWxhZnhNWDNWQi1MSkRZVTM5VHcyTlotZHFIQ3BfYzVyTjY0TDTSAccBQVVfeXFMUGJubnJ1Z3B0bk5rTmdTcWFxY1dkUDlWRXItMVhBUE4tWlNOdjZoNUF1U1BJaWNTRW83MnhSQTdhRjZ0RzBoUUJlbTVFR3ZBMm5IcnB1OHRNT2dXdUtkMWdxVnJHSGl0S2d1VlY5ekVNaDdObHBNNlZKQkpNZkRrbmhkcmJRcUxhMzhMSFFIcHpRZjF1UGF5SXJKVFY3VXZNSW5SQ1RCUFNCaTFXTkRLSmJHN3FFNzBuWWVVbWtvR3JKaVdQUFl4Zw?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcEk2czJpM2lQTkRYMmQ3YzJjLUN4bm9RWlpXQ1FXR1duakVQVnJSNC10WXFvcFpFb2VFZ2p5SGdReVIwV0hSV3lDaWdiOUIyTzNmSGFmZEoyWUlpaE5kUUpMTnRFdmM3d19fT1piSjJkU3lDSVRXcWVJc25OMmhvbEhvbGxXUTdWeEtOeXlJR2ZCZTRtNUdLWnJPbWxhZnhNWDNWQi1MSkRZVTM5VHcyTlotZHFIQ3BfYzVyTjY0TDTSAccBQVVfeXFMUGJubnJ1Z3B0bk5rTmdTcWFxY1dkUDlWRXItMVhBUE4tWlNOdjZoNUF1U1BJaWNTRW83MnhSQTdhRjZ0RzBoUUJlbTVFR3ZBMm5IcnB1OHRNT2dXdUtkMWdxVnJHSGl0S2d1VlY5ekVNaDdObHBNNlZKQkpNZkRrbmhkcmJRcUxhMzhMSFFIcHpRZjF1UGF5SXJKVFY3VXZNSW5SQ1RCUFNCaTFXTkRLSmJHN3FFNzBuWWVVbWtvR3JKaVdQUFl4Zw?oc=5",
-      "summary": "Telangana’s Growth Push Raises Concerns Over Land and Water  Frontline Magazine",
-      "image": "https://picsum.photos/seed/991/640/360",
-      "publishedAt": "2026-12-29T10:07:16.000Z",
-      "titleTe": "తెలంగాణలో భూమి మరియు నీరు మీద ఆందోళనలు",
-      "summaryEn": "Concerns have been raised regarding land and water issues in Telangana amid its growth initiatives.",
-      "summaryTe": "తెలంగాణలో అభివృద్ధి కార్యక్రమాల మధ్య భూమి మరియు నీరు పట్ల ఆందోళనలు వ్యక్తం అయ్యాయి. ఈ విధానాలు చిత్త సప్ప్రేశాలు కంటే తీవ్రమైనవి.",
-      "relevanceScore": 6,
-      "tags": [
-        "Politics",
-        "Telangana"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
     },
     {
       "sourceId": "gn-consumer-rights",
@@ -356,79 +274,52 @@
       "summary": "Game Over for Online Scams? Karnataka Sets Up India's First Consumer Affairs Directorate  Dynamite News",
       "image": "https://picsum.photos/seed/330/640/360",
       "publishedAt": "2026-12-25T05:37:21.000Z",
-      "titleTe": "ఆన్‌లైన్ మోసాలకు ఆటకట్టించడం? కర్ణాటక భారతదేశపు మొదటి కస్టమర్ వ్యవహారాలకు డైరెక్టరేట్ స్థాపించింది",
+      "titleTe": "కర్ణాటక ప్రభుత్వం నూతన వినియోగదారు వ్యవస్థను ఏర్పాటుచేసింది",
       "summaryEn": "Karnataka has established India's first Consumer Affairs Directorate to combat online scams.",
-      "summaryTe": "కర్ణాటకం ఆన్‌లైన్ మోసాలకు ఎదురుగా నిలబడటానికి భారత్‌లోని మొదటి కస్టమర్ వ్యవహారాల డైరెక్టరేట్‌ను స్థాపించింది. ఇది వినియోగదారుల భద్రతా విధానాలను పటిష్టం చేయనుంది.",
-      "relevanceScore": 7,
-      "tags": [
-        "consumer rights",
-        "online scams",
-        "Karnataka"
-      ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
-    },
-    {
-      "sourceId": "gn-ott-netflix-telugu",
-      "sourceName": "Google News — Netflix Telugu",
-      "category": "ott",
-      "language": "en",
-      "title": "South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More - Esquire India",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVEpZQmdsTkRBak8xWlZJUV9oUlRQYkppNVJYSEVHYW9QWTk4dVljVDNrYjRoVVFfejBadXJfM0VKSmlpR0ZIeGZRZHJXQ3dleUFMUzdHdFJTM2s5VGRoUUMtUHQtZXhhTnE3U2p5bWVyVjM5RWFUMTl2OHdqdHVFYmcxRmJ3bkxfRmVpbDQtd3NmY3BiMGFQTGlPNzMxRmFkTXBncURsbzBldGJaTzFWRHl3aGY3MWdJQ2FyWmtCdnFCeGRxZjMyc3h1c0FrcWZ1TTB5Wjk5SnlpbXBDUU5zN29Xdm1jTW9wenEtb0JoY3XSAf4BQVVfeXFMTUNFeE5hOXpHOFlpb2xEaXI0VG1WeVJLWWR1S0M1YWNqeVZWY0ZyTi1wbTYwS2poNmh5UmJzZm9JVU10V2RJeHI4WjNGdGhFNVBGSTBaNWhNS1BxbWQ5WmhVQzBqRzN0UTU1N1RzX0p1UVNMODFTaGpTVlh0N1NnVnpfVk5oQTczekMzVFhSLUh6dkl3akJlaGNSZmV2cHdmX09ia3REN1ItV0JjbWphVVptRjBkT2ZGbktKQjVhZ3MzemhoMUNiendhNk9IdjFJQWlrZEY5bVRRVVBaOVE4aXhUeVhfcENzaHNId2c2RmJyS0xuVmFVTVk0bVZ6d1E?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVEpZQmdsTkRBak8xWlZJUV9oUlRQYkppNVJYSEVHYW9QWTk4dVljVDNrYjRoVVFfejBadXJfM0VKSmlpR0ZIeGZRZHJXQ3dleUFMUzdHdFJTM2s5VGRoUUMtUHQtZXhhTnE3U2p5bWVyVjM5RWFUMTl2OHdqdHVFYmcxRmJ3bkxfRmVpbDQtd3NmY3BiMGFQTGlPNzMxRmFkTXBncURsbzBldGJaTzFWRHl3aGY3MWdJQ2FyWmtCdnFCeGRxZjMyc3h1c0FrcWZ1TTB5Wjk5SnlpbXBDUU5zN29Xdm1jTW9wenEtb0JoY3XSAf4BQVVfeXFMTUNFeE5hOXpHOFlpb2xEaXI0VG1WeVJLWWR1S0M1YWNqeVZWY0ZyTi1wbTYwS2poNmh5UmJzZm9JVU10V2RJeHI4WjNGdGhFNVBGSTBaNWhNS1BxbWQ5WmhVQzBqRzN0UTU1N1RzX0p1UVNMODFTaGpTVlh0N1NnVnpfVk5oQTczekMzVFhSLUh6dkl3akJlaGNSZmV2cHdmX09ia3REN1ItV0JjbWphVVptRjBkT2ZGbktKQjVhZ3MzemhoMUNiendhNk9IdjFJQWlrZEY5bVRRVVBaOVE4aXhUeVhfcENzaHNId2c2RmJyS0xuVmFVTVk0bVZ6d1E?oc=5",
-      "summary": "South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More  Esquire India",
-      "image": "https://picsum.photos/seed/200/640/360",
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "titleTe": "దక్షిణ భారత OTT విడుదలలు ఈ వారం",
-      "summaryEn": "Overview of South Indian OTT releases for the week of December 21-27, 2026.",
-      "summaryTe": "డిసెంబర్ 21-27, 2026 మధ్య దక్షిణ భారత OTT విడుదలల సమీక్ష. 12 కొత్త సినిమాలు మరియు షోలు అందుబాటులో ఉన్నాయి.",
-      "relevanceScore": 7,
-      "tags": [
-        "OTT",
-        "Movies"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
-    },
-    {
-      "sourceId": "gn-ap-chandrababu",
-      "sourceName": "Google News — AP Chandrababu TDP",
-      "category": "politics",
-      "language": "en",
-      "title": "'Sirens of service, not smears': TDP's Pattabhi Ram slams YSRCP’s 108 and 104 campaign - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUmNsQ2lCY0hHRnpqVWwzb1ZIaEJXS3BCVGpTRnFrQVZPMjZXSkp5RjNtaE1BZFNhVndGM3ZmM3UzM2hRbWVEN1B6RURSU2hiNDloUFNwNUFxLWc5Mmk2VERkNjhnMnc1MFU2UThHSEg1ODgzdVRZMS01Q0stVF84QzN5eXJjZDItc05nQjZlM0RDblBUdlNWd0NzT0h0dUpjeGcyYXp4TzlwU2JYNDBveXRlRVpHV1BhTUltbVFfdXB5bUpJbDl3V1YwMlNmVGtFaXk0T09Jc29FTmF5LWc?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUmNsQ2lCY0hHRnpqVWwzb1ZIaEJXS3BCVGpTRnFrQVZPMjZXSkp5RjNtaE1BZFNhVndGM3ZmM3UzM2hRbWVEN1B6RURSU2hiNDloUFNwNUFxLWc5Mmk2VERkNjhnMnc1MFU2UThHSEg1ODgzdVRZMS01Q0stVF84QzN5eXJjZDItc05nQjZlM0RDblBUdlNWd0NzT0h0dUpjeGcyYXp4TzlwU2JYNDBveXRlRVpHV1BhTUltbVFfdXB5bUpJbDl3V1YwMlNmVGtFaXk0T09Jc29FTmF5LWc?oc=5",
-      "summary": "'Sirens of service, not smears': TDP's Pattabhi Ram slams YSRCP’s 108 and 104 campaign  ANI News",
-      "image": "https://picsum.photos/seed/119/640/360",
-      "publishedAt": "2026-12-21T08:00:00.000Z",
-      "titleTe": "టిడిపి నేత పటబి రామ్ యుస్ఆర్సిపి పై విమర్శలు",
-      "summaryEn": "TDP's Pattabhi Ram criticized YSRCP's campaign regarding the 108 and 104 services.",
-      "summaryTe": "టిడిపి నేత పటబి రామ్ 108 మరియు 104 సేవలపై యువా ఆంధ్ర పార్టీకి విమర్శలు చేశారు. ఈ ప్రకటన రాజకీయ వర్గాల్లో తీవ్ర చర్చలకు దారితీస్తోంది.",
-      "relevanceScore": 6,
-      "tags": [
-        "Politics"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
-    },
-    {
-      "sourceId": "gn-cyber-fraud",
-      "sourceName": "Google News — Cyber Fraud India",
-      "category": "rights",
-      "language": "en",
-      "title": "Telugu film industry joins cybercrime awareness drive amid AI deepfake concerns - Hyderabad Mail",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR1c2MDJnRWJTa3VTSWk2UWJySU9sSjhHNzcwaXZSRFB6RmhqY3NMc2JteDhvcnlOX0FPLWtkLWhhWWtXcHVEUXVxdjJGeVBQdG5VYUZRNkFMcFV0ckVIb0EzdWlUMWFaRnQ3RG9xb2RRUllLQVN5MjFNNEx5MUNESE5TOURGRS05VktKTDdYXzY?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR1c2MDJnRWJTa3VTSWk2UWJySU9sSjhHNzcwaXZSRFB6RmhqY3NMc2JteDhvcnlOX0FPLWtkLWhhWWtXcHVEUXVxdjJGeVBQdG5VYUZRNkFMcFV0ckVIb0EzdWlUMWFaRnQ3RG9xb2RRUllLQVN5MjFNNEx5MUNESE5TOURGRS05VktKTDdYXzY?oc=5",
-      "summary": "Telugu film industry joins cybercrime awareness drive amid AI deepfake concerns  Hyderabad Mail",
-      "image": "https://picsum.photos/seed/870/640/360",
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "titleTe": "తెలుగు సినిమా పరిశ్రమ కృత్రిమ మేధస్సు తో ఇంటర్నెట్ మోసాల మీద అవగాహన పెంచుతున్నది",
-      "summaryEn": "The Telugu film industry is participating in an awareness drive against cybercrime amid concerns about AI deepfakes.",
-      "summaryTe": "తెలుగు సినిమా పరిశ్రమ కృత్రిమ మేధస్సు డీప్ ఫేక్‌ లపై అసలైన చార్లు పెంచడానికి అవగాహన కార్యక్రమంలో భాగంగా ఉంది. వారు సైబర్ క్రైమ్ పై అవగాహన కల్గిస్తున్నాయి.",
+      "summaryTe": "కర్ణాటక రాష్ట్రం ఆన్‌లైన్ మోసాలను ఎదుర్కొనడానికి భారతదేశంలో తొలి వినియోగదారు వ్యవహార శాఖను నెలకొల్పింది. ఇది గణనీయంగా ప్రజల రక్షణకు అవసరం.",
       "relevanceScore": 8,
       "tags": [
-        "Telugu cinema",
-        "cybercrime",
-        "AI"
+        "Karnataka",
+        "consumer rights",
+        "scams"
       ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
+    },
+    {
+      "sourceId": "gn-telangana-brs",
+      "sourceName": "Google News — Telangana BRS KCR",
+      "category": "politics",
+      "language": "en",
+      "title": "BRS to question govt over farmers’ dues, fee reimbursement, employees’ DA arrears, Telangana’s water interests; demands 20-day Assembly session - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOWWNtLTBIbmt2bDVvcmh5NU9tcmR0N3lEdjQ2cWs4N2pPMlNNOVRlYmg1SVhxSVRtWWZjTkJlV3hsZVBtZVE1NTZtT1FneTA5V3JWTTd6alJNSTFFMVhvTm9FVVJzSlBSZFlNTjhfdmQyU1BoeC1UeGFUMnl6c3ZPaFFYdUlsM2ozSzhKdVNOWEtHNndJeG1ZZkF2LVNuM3ZGbVJMdEhVbXE3Q1BpU3FiMENuRS1CSU1XQVVyY2xpeDM1TllreVBYVjBXTGpfai1PWlpTTmZCTG5QMENoNFVnSjNyWlZQQVhEZ3N3Q2xQdTJrZlNaSHhLemxNRndiaWxqeFZMckFkQmlYYVpCOGM2MW56WldqOW40dFE5QmpMUG1CR1BfZTBCOWNEaFgzcUlvNGNZ?oc=5",
+      "realLink": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOWWNtLTBIbmt2bDVvcmh5NU9tcmR0N3lEdjQ2cWs4N2pPMlNNOVRlYmg1SVhxSVRtWWZjTkJlV3hsZVBtZVE1NTZtT1FneTA5V3JWTTd6alJNSTFFMVhvTm9FVVJzSlBSZFlNTjhfdmQyU1BoeC1UeGFUMnl6c3ZPaFFYdUlsM2ozSzhKdVNOWEtHNndJeG1ZZkF2LVNuM3ZGbVJMdEhVbXE3Q1BpU3FiMENuRS1CSU1XQVVyY2xpeDM1TllreVBYVjBXTGpfai1PWlpTTmZCTG5QMENoNFVnSjNyWlZQQVhEZ3N3Q2xQdTJrZlNaSHhLemxNRndiaWxqeFZMckFkQmlYYVpCOGM2MW56WldqOW40dFE5QmpMUG1CR1BfZTBCOWNEaFgzcUlvNGNZ?oc=5",
+      "summary": "BRS to question govt over farmers’ dues, fee reimbursement, employees’ DA arrears, Telangana’s water interests; demands 20-day Assembly session  ANI News",
+      "image": "https://picsum.photos/seed/88/640/360",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "titleTe": "BRS to question govt over farmers’ dues, fee reimbursement, employees’ DA arrears, Telangana’s water interests; demands 20-day Assembly session - ANI News",
+      "summaryEn": "BRS to question govt over farmers’ dues, fee reimbursement, employees’ DA arrears, Telangana’s water interests; demands 20-day Assembly session  ANI News",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.474Z"
+    },
+    {
+      "sourceId": "gn-amaravati",
+      "sourceName": "Google News — Amaravati Capital",
+      "category": "politics",
+      "language": "en",
+      "title": "In Photos: Amaravatis Revival Often Goes Against Nature - TheWire.in",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdS1DNlhtbTRpOUJZc0dyS3lWcHZJMWFNd3F6WjV6WG95azMzS01xMmZLYjlrbnl6Wkxuc09TRnh2a2FRaFJCbmYyQ3RCU1NXbk1vRDFONnBlYnoyYXlpbkRDYTNZN0J1eDBJZWZvTVNybFI2aVdhX2dvTjJYNXhSbzNqQ2dncUtka0dWRWNuUk11ZlHSAZgBQVVfeXFMTjNubldtUnoxczVibEs2ZzVNWThMUlhNUFRKLS1rREV6U1dKbEo1QTRjcW1JVTVpOE5lWWdEbTJBYm40WVJBZWlNSktvOThqSGtzclpHMjNfQXdfM0FVd0E3UzEydFQxM0pqV0pCYkhNd0dWSHNzMExadG1YWlVOVmVHXzBYQU1ma3JXVXUxdGVUaENYZHpjdzE?oc=5",
+      "realLink": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdS1DNlhtbTRpOUJZc0dyS3lWcHZJMWFNd3F6WjV6WG95azMzS01xMmZLYjlrbnl6Wkxuc09TRnh2a2FRaFJCbmYyQ3RCU1NXbk1vRDFONnBlYnoyYXlpbkRDYTNZN0J1eDBJZWZvTVNybFI2aVdhX2dvTjJYNXhSbzNqQ2dncUtka0dWRWNuUk11ZlHSAZgBQVVfeXFMTjNubldtUnoxczVibEs2ZzVNWThMUlhNUFRKLS1rREV6U1dKbEo1QTRjcW1JVTVpOE5lWWdEbTJBYm40WVJBZWlNSktvOThqSGtzclpHMjNfQXdfM0FVd0E3UzEydFQxM0pqV0pCYkhNd0dWSHNzMExadG1YWlVOVmVHXzBYQU1ma3JXVXUxdGVUaENYZHpjdzE?oc=5",
+      "summary": "In Photos: Amaravatis Revival Often Goes Against Nature  TheWire.in",
+      "image": "https://picsum.photos/seed/606/640/360",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "titleTe": "In Photos: Amaravatis Revival Often Goes Against Nature - TheWire.in",
+      "summaryEn": "In Photos: Amaravatis Revival Often Goes Against Nature  TheWire.in",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.474Z"
     },
     {
       "sourceId": "gn-nri-achievements",
@@ -441,38 +332,16 @@
       "summary": "TN BJP NRI Cell Honors T. Vishnudatta Jayaraman With Diaspora Media Excellence Award  South Asian Herald",
       "image": "https://picsum.photos/seed/449/640/360",
       "publishedAt": "2026-12-17T08:00:00.000Z",
-      "titleTe": "తన సంస్కృతితీరాలను చెలామణి చేసిన T. విశ్ణుదత్త జయరామన్ కు TN బీజేపీ NRI సెల్ గౌరవించిన స‌న్మానం",
-      "summaryEn": "The TN BJP NRI Cell has honored T. Vishnudatta Jayaraman with the Diaspora Media Excellence Award for his contributions.",
-      "summaryTe": "TN బీజేపీ NRI సెల్ తన కృషి కోసం T. విశ్ణుదత్త జయరామన్ ను డయాస్పోరా మీడియా ఎక్సలెన్స్ అవార్డుతో గౌరవించైంది. ఇది ఆయన మ్యాయమ ద్వారా సంస్కృతికి ప్రోత్సహాన్ని అందించిన ప్రతీక.",
-      "relevanceScore": 6,
-      "tags": [
-        "T. Vishnudatta Jayaraman",
-        "award",
-        "NRI",
-        "BJP"
-      ],
-      "processedAt": "2027-01-02T09:28:58.948Z"
-    },
-    {
-      "sourceId": "gn-tirumala",
-      "sourceName": "Google News — Tirumala TTD",
-      "category": "spiritual",
-      "language": "en",
-      "title": "Tirumala Vaikunta Ekadasi 2026: 8.3 Lakh Devotees Expected, TTD Darshan Rules | Tirumala Vaikunta Ekadasi 2026 | Vaikunta Ekadasi 2026 | Vaikunta Ekadasi December 20 | Tirupati Vaikunta Ekadasi | TTD Latest News | Tirumala Temple News | TTD Dar - Howl.link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9OS2V6Ti1wX3pxc3RsdG1tUDYwMElsN1lSWkJRVUR6UFY4UjVEa2JWWGMxSHNpSzYwZ2xZ?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9OS2V6Ti1wX3pxc3RsdG1tUDYwMElsN1lSWkJRVUR6UFY4UjVEa2JWWGMxSHNpSzYwZ2xZ?oc=5",
-      "summary": "Tirumala Vaikunta Ekadasi 2026: 8.3 Lakh Devotees Expected, TTD Darshan Rules | Tirumala Vaikunta Ekadasi 2026 | Vaikunta Ekadasi 2026 | Vaikunta Ekadasi December 20 | Tirupati Vaikunta Ekadasi | TTD Latest News | Tirumala Temple News | TTD Dar  Howl.link",
-      "image": "https://picsum.photos/seed/719/640/360",
-      "publishedAt": "2026-12-16T05:42:38.000Z",
-      "titleTe": "తిరుమల వైకుంఠ ఏకాదశి 2026: 8.3 లక్షల భక్తులు అంచనా",
-      "summaryEn": "Over 8.3 lakh devotees are expected for Tirumala Vaikunta Ekadasi 2026, with specific darshan rules.",
-      "summaryTe": "2026లోtirumala వైకుంఠ ఏకాదశి కోసం 8.3 లక్షల మందికి పైగా భక్తులు వచ్చేటట కంటే కచ్చితమైన దర్శన నిబంధనలు ఉన్నాయి. TTD తాజా సమాచారం అందించారు.",
+      "titleTe": "TN BJP NRI సెల్ టి. విష్ణు దత్త జయరామ్ కు ఉద్యమ మీడియా ప్రావీణ్యం పురస్కారం అందించింది",
+      "summaryEn": "TN BJP NRI Cell honors T. Vishnudatta Jayaraman with the Diaspora Media Excellence Award.",
+      "summaryTe": "TN BJP NRI సెల్ టి. విష్ణు దత్త జయరామ్ కు ఇలా ప్రవర్త వార్షిక పురస్కారం అందించింది. ఇది వారి కృషిని గుర్తించి ప్రారంభించింది.",
       "relevanceScore": 7,
       "tags": [
-        "Spiritual",
-        "Tirumala"
+        "BJP",
+        "NRI",
+        "awards"
       ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
     },
     {
       "sourceId": "gn-consumer-rights",
@@ -485,16 +354,16 @@
       "summary": "India’s Transnational Scam Industry and the West’s Convenient Silence  Fair Observer",
       "image": "https://picsum.photos/seed/851/640/360",
       "publishedAt": "2026-12-09T08:00:00.000Z",
-      "titleTe": "భారతీయ అంతర్జాతీయ మోస పరిశ్రమ మరియు పశ్చిమ దేశాల సౌకర్యవాద నిశ్శబ్దం",
-      "summaryEn": "The article discusses India's transnational scam industry and the silence of the West on the issue.",
-      "summaryTe": "భారతదేశం అంతర్జాతీయ మోస పరిశ్రమ మరియు పశ్చిమ దేశాల పట్ల సౌకర్యవాద నిశ్శబ్దంపై ఈ ఆర్టికల్ చర్చిస్తుంది. ఇది అతిపెద్ద సమస్యలు పైన రేఖాచిత్రాన్ని గీయుతోంది.",
+      "titleTe": "భారత ఉపఖండంలో అంతర్జాతీయ మోసాల పరిశ్రమ మరియు పశ్చిమ నిశ్శబ్దం",
+      "summaryEn": "The article addresses the convenience of silence regarding India's transnational scam industry.",
+      "summaryTe": "భారత ఉపఖండంలో అంతర్జాతీయ మోసాల పరిశ్రమపై పశ్చిమ దేశాలు నిశ్శబ్ధం ఎందుకు ఉన్నాయని ఈ ఆర్టికల్ వివరిస్తుంది. ఇది చర్చకు ఒక కొత్త కోణం.",
       "relevanceScore": 6,
       "tags": [
         "scams",
-        "rights",
+        "international",
         "India"
       ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
     },
     {
       "sourceId": "gn-ap-chandrababu",
@@ -507,36 +376,12 @@
       "summary": "Chandrababu Naidu moves resolution in Andhra Assembly to ratify delimitation-linked women’s quota Bills  The New Indian Express",
       "image": "https://picsum.photos/seed/667/640/360",
       "publishedAt": "2026-12-07T08:00:00.000Z",
-      "titleTe": "చంద్రబాబు నాయుడు అసెంబ్లీలో మహిళల కోటా బిల్లుకు తీర్మానం చేస్తున్నారు",
-      "summaryEn": "Chandrababu Naidu has moved a resolution in the Andhra Pradesh Assembly to ratify women’s quota bills linked to delimitation.",
-      "summaryTe": "చంద్రబాబు నాయుడు ఆండ్ర ప్రదేశ్ అసెంబ్లీలో మహిళల కోటా బిల్లులను సంబంధిత తీర్మానంతో ముందుకు వెళ్ళించారు. ఇది మహిళల ప్రతినిధతకు నూతన మార్గాన్ని తెస్తుంది.",
-      "relevanceScore": 7,
-      "tags": [
-        "Politics"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
-    },
-    {
-      "sourceId": "gn-cyber-fraud",
-      "sourceName": "Google News — Cyber Fraud India",
-      "category": "rights",
-      "language": "en",
-      "title": "Hyderabad Email Scam: Firm Loses Rs. 2.8 Crore - INDToday",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sc3duZDBZSGJ3YUlpUE5pckV6OHg2RnlmR2xjZWhfa3IxUUdCc3VGak9qVC0ydFBOWmh1NHNpQnJQSldCRFQ2OVN4NlZ6dUpJbElKNUQ5SFJhM0ZyQUZ4LU1MMDNjNkhMUE9RYXlIOUk4VjlU?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sc3duZDBZSGJ3YUlpUE5pckV6OHg2RnlmR2xjZWhfa3IxUUdCc3VGak9qVC0ydFBOWmh1NHNpQnJQSldCRFQ2OVN4NlZ6dUpJbElKNUQ5SFJhM0ZyQUZ4LU1MMDNjNkhMUE9RYXlIOUk4VjlU?oc=5",
-      "summary": "Hyderabad Email Scam: Firm Loses Rs. 2.8 Crore  INDToday",
-      "image": "https://picsum.photos/seed/389/640/360",
-      "publishedAt": "2026-12-05T08:00:00.000Z",
-      "titleTe": "హైదరాబాద్ ఇమెయిల్ మోసాలు: సంస్థ రూ. 2.8 కోట్ల నష్టం చేసింది",
-      "summaryEn": "A Hyderabad-based firm lost ₹2.8 crores due to an email scam.",
-      "summaryTe": "ఒక హైదరాబాద్ కేంద్రిత సంస్థ ఈమెయిల్ మోసాల కారణంగా రూ. 2.8 కోట్ల నష్టం చవిచూసింది. ఇది చాలా ప్రతిపాదించిన అంశం.",
-      "relevanceScore": 7,
-      "tags": [
-        "cyber fraud",
-        "Hyderabad",
-        "scam"
-      ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
+      "titleTe": "Chandrababu Naidu moves resolution in Andhra Assembly to ratify delimitation-linked women’s quota Bills - The New Indian Express",
+      "summaryEn": "Chandrababu Naidu moves resolution in Andhra Assembly to ratify delimitation-linked women’s quota Bills  The New Indian Express",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.473Z"
     },
     {
       "sourceId": "gn-consumer-rights",
@@ -549,104 +394,34 @@
       "summary": "Karthigai Deepam at 'Deepathoon', Digital Arrest Scams, Fake SC Websites: Explore Key Supreme Court November 2026 Rulings & Developments  SCC Online",
       "image": "https://picsum.photos/seed/464/640/360",
       "publishedAt": "2026-12-05T08:00:00.000Z",
-      "titleTe": "కార్థికై దీపం, డిజిటల్ అరెస్ట్ మోసాలు: ముఖ్యమైన సుప్రీంకోర్టు నవంబర్ 2026 తీర్పులు",
-      "summaryEn": "This article explores key Supreme Court rulings and developments in November 2026, including topics like digital scams and festival celebrations.",
-      "summaryTe": "ఈ ఆర్టికల్ నవంబర్ 2026లో జరిగిన ముఖ్యమైన సుప్రీంకోర్టు తీర్పులు మరియు పరిణామాలను పరిశీలిస్తుంది. ఇందులో డిజిటల్ మోసాలు మరియు పండుగ వేడుకల గురించి సమాచారమిస్తోంది.",
-      "relevanceScore": 5,
-      "tags": [
-        "Supreme Court",
-        "legal",
-        "India"
-      ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
-    },
-    {
-      "sourceId": "gn-ott-amazon-disney",
-      "sourceName": "Google News — Amazon Disney Telugu",
-      "category": "ott",
-      "language": "en",
-      "title": "New OTT Releases This Month (December'26) | Browse Latest OTT Movies and Show Releases - Vi",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZDJNODZNQUxYdXN2a2tJZktjMDJ1UzVpQm5PRVAwN296UURFVFhWcEZFNWRuTzEtVVkyd3ozQVBmTjI1WEM3UEVDLW9qd0QwckdycnYtYmFQRGVG?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZDJNODZNQUxYdXN2a2tJZktjMDJ1UzVpQm5PRVAwN296UURFVFhWcEZFNWRuTzEtVVkyd3ozQVBmTjI1WEM3UEVDLW9qd0QwckdycnYtYmFQRGVG?oc=5",
-      "summary": "New OTT Releases This Month (December'26) | Browse Latest OTT Movies and Show Releases  Vi",
-      "image": "https://picsum.photos/seed/415/640/360",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "titleTe": "ఈ నెల కొత్త OTT విడుదలలు (డిసెంబరు 26)",
-      "summaryEn": "New OTT releases for December 2026 are discussed, inviting viewers to browse the latest movies and shows.",
-      "summaryTe": "డిసెంబర్ 2026 కోసం కొత్త OTT విడుదలలను చర్చిస్తున్నారు. వీక్షకులు తాజా సినిమాలు మరియు షోస్‌ను చూడమని ఆహ్వానించుతున్నారు.",
+      "titleTe": "కార్తికై దీపం, డిజిటల్ అరెస్టులు మరియు కుంభకోణాలపై న్యాయస్థానాల తీర్పులు",
+      "summaryEn": "Key Supreme Court rulings in November 2026 involve Karthigai Deepam and digital scams.",
+      "summaryTe": "నవంబర్ 2026 లో కీలకమైన సుప్రీం కోర్టు తీర్పులు కార్తికై దీపం మరియు డిజిటల్ కుంభకోణాలను కలిగి ఉంటాయి. ఇది సాధారణ ప్రాజెక్టులపై ప్రభావం చూపుతుంది.",
       "relevanceScore": 7,
       "tags": [
-        "OTT",
-        "movies",
-        "releases"
+        "Supreme Court",
+        "Karthigai Deepam",
+        "legal"
       ],
-      "processedAt": "2027-01-02T09:29:22.617Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
     },
     {
-      "sourceId": "gn-ap-ysrcp-jagan",
-      "sourceName": "Google News — AP YSRCP Jagan",
+      "sourceId": "gn-telangana-brs",
+      "sourceName": "Google News — Telangana BRS KCR",
       "category": "politics",
       "language": "en",
-      "title": "YS Jagan praises proposal to increase Lok Sabha seats for all states by a uniform 50% - The News Minute",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeURVWk9XR256UFBRa0NoaTlTcEYwSExlVHNYNFJsMS16VVlUWWFBSlpYeHBCeGgtbG9ud2tQSlpnUWdTMVRPZGlIRkI4X2hqODhzRnBSYWxyZDVVWFNsSFBiOF9aNlZ3OV9rUDlxeHhpeF9yQ3UwRUFFeGQ5S19kM0t1S0NmVEVTTjItalBRTzJLdWZNRG9xNThoZ05iRjFKM1JuX1R2TjhCU1V6S3hpYmh5V0IwUEFrT3pWQVp4aVVGV25ndlVnSw?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeURVWk9XR256UFBRa0NoaTlTcEYwSExlVHNYNFJsMS16VVlUWWFBSlpYeHBCeGgtbG9ud2tQSlpnUWdTMVRPZGlIRkI4X2hqODhzRnBSYWxyZDVVWFNsSFBiOF9aNlZ3OV9rUDlxeHhpeF9yQ3UwRUFFeGQ5S19kM0t1S0NmVEVTTjItalBRTzJLdWZNRG9xNThoZ05iRjFKM1JuX1R2TjhCU1V6S3hpYmh5V0IwUEFrT3pWQVp4aVVGV25ndlVnSw?oc=5",
-      "summary": "YS Jagan praises proposal to increase Lok Sabha seats for all states by a uniform 50%  The News Minute",
-      "image": "https://picsum.photos/seed/843/640/360",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "titleTe": "యస్ జగన్ అన్ని రాష్ట్రాలకు లోక్ సభ స్థానాలను 50% పెంచడం కోసం ప్రతిపాదనను ప్రశంసించారు",
-      "summaryEn": "YS Jagan has praised a proposal to uniformly increase Lok Sabha seats for all states by 50%.",
-      "summaryTe": "యస్ జగన్ అన్ని రాష్ట్రాలకు లోక్ సభ స్థానాలను 50% పెంచే ప్రతిపాదనను ప్రశంసించారు. ఇది దేశంలో రాజకీయ దృక్పథాన్ని మార్చగలదు.",
-      "relevanceScore": 8,
-      "tags": [
-        "politics",
-        "YS Jagan",
-        "Lok Sabha"
-      ],
-      "processedAt": "2027-01-02T09:29:22.617Z"
-    },
-    {
-      "sourceId": "gn-ott-amazon-disney",
-      "sourceName": "Google News — Amazon Disney Telugu",
-      "category": "ott",
-      "language": "en",
-      "title": "Royally Scandalous K-Drama The Remarried Empress Is Now Streaming - Disney+",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TTkpzbGVOeVhfakZqbVZBZjVCbFlvTDZ5bG9xVEd4Nkc5aEFPblNMWDJGZ2F0RHRWSzR6WEU1czQ5bzFacng5OHFmRlhUdEZmU0JnWXdydThvSnNuN1kxa0FMLXlRY29WTnZ1UllycGtwaU0?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TTkpzbGVOeVhfakZqbVZBZjVCbFlvTDZ5bG9xVEd4Nkc5aEFPblNMWDJGZ2F0RHRWSzR6WEU1czQ5bzFacng5OHFmRlhUdEZmU0JnWXdydThvSnNuN1kxa0FMLXlRY29WTnZ1UllycGtwaU0?oc=5",
-      "summary": "Royally Scandalous K-Drama The Remarried Empress Is Now Streaming  Disney+",
-      "image": "https://picsum.photos/seed/611/640/360",
-      "publishedAt": "2026-11-25T08:00:00.000Z",
-      "titleTe": "క్రియేటివ్ లవ్ కరణ్ డ్రామా 'ద్ రీమార్రెడ్ ఎంప్రెస్' ఇప్పుడు స్ట్రీమింగ్‌లో ఉంది",
-      "summaryEn": "The K-Drama 'The Remarried Empress' is now available for streaming on Disney+.",
-      "summaryTe": "K-Drama 'ద్ రీమార్రెడ్ ఎంప్రెస్' ఇప్పుడు Disney+లో స్ట్రీమింగ్‌కు అందుబాటులో ఉంది. అభిమానులు ఈ డ్రామాను చూడవచ్చు.",
-      "relevanceScore": 6,
-      "tags": [
-        "K-Drama",
-        "streaming",
-        "entertainment"
-      ],
-      "processedAt": "2027-01-02T09:29:22.617Z"
-    },
-    {
-      "sourceId": "gn-allu-arjun",
-      "sourceName": "Google News — Allu Arjun",
-      "category": "entertainment",
-      "language": "en",
-      "title": "PUSHPA: 3 THE RAMPAGE | Official Trailer | Allu Arjun | Sukumar | Rashmika | New Movie Trailer - YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YaHpYMUVvdWtfR0ZoN1FLZFZNTmJNWnYwbWJDZU4ybGw4b2Zhc043bmFRSVlJT3ppNVlsS0dYYXIxaXRIWFNTM2RzUUZlMEJCT2l2dDJZa2VDVV9J?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YaHpYMUVvdWtfR0ZoN1FLZFZNTmJNWnYwbWJDZU4ybGw4b2Zhc043bmFRSVlJT3ppNVlsS0dYYXIxaXRIWFNTM2RzUUZlMEJCT2l2dDJZa2VDVV9J?oc=5",
-      "summary": "PUSHPA: 3 THE RAMPAGE | Official Trailer | Allu Arjun | Sukumar | Rashmika | New Movie Trailer  YouTube",
-      "image": "https://picsum.photos/seed/387/640/360",
-      "publishedAt": "2026-11-12T08:00:00.000Z",
-      "titleTe": "PUSHPA: 3 THE RAMPAGE | అధికారిక ట్రైలర్",
-      "summaryEn": "The official trailer for 'PUSHPA: 3 THE RAMPAGE' featuring Allu Arjun has been released.",
-      "summaryTe": "'PUSHPA: 3 THE RAMPAGE' సినిమాకు సంబంధించిన అధికారిక ట్రైలర్ విడుదలైంది. అల్లు అర్జున్ ముఖ్య పాత్రలో కనిపిస్తున్నారు.",
-      "relevanceScore": 8,
-      "tags": [
-        "Allu Arjun",
-        "Movies",
-        "Trailer"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
+      "title": "\"I haven't read 80,000 books like KCR has\": Telangana CM defends climate focus at Bharat Summit 2026, hits out at KTR over water crisis - indiagazette.com",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeUdocGE3cV82UzZKVXU3eGtfS2RuV1NZTFI0QW9mNVFmZWZfMXVxb3BRYXJSaS1xOVo2eWhtWEpwdmg0cVlXaXM0ckNKNE92dkVTQ0M4ZHZjWVc4UGVCQTdMX3VFTVBoQ3dDNkREcmdCQjhUZzRWT2c3ZzF6WUtuNTlBWlZpVkxyWXJVeE0zX0syRFVZN1hScEdJZ1NMZE1PcjFuMzJCaEFXRnhTVjZodW1PaEZpRTM0SnFJYWVRLWQ1WXFlRU8weUF0Q2pVWGdacWREX284REhWcU9hd2R0MnhGeE5ORFVLMUtYVDlsMUhOZENEVFJTdlN3bEtRTlBnUE9v?oc=5",
+      "realLink": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeUdocGE3cV82UzZKVXU3eGtfS2RuV1NZTFI0QW9mNVFmZWZfMXVxb3BRYXJSaS1xOVo2eWhtWEpwdmg0cVlXaXM0ckNKNE92dkVTQ0M4ZHZjWVc4UGVCQTdMX3VFTVBoQ3dDNkREcmdCQjhUZzRWT2c3ZzF6WUtuNTlBWlZpVkxyWXJVeE0zX0syRFVZN1hScEdJZ1NMZE1PcjFuMzJCaEFXRnhTVjZodW1PaEZpRTM0SnFJYWVRLWQ1WXFlRU8weUF0Q2pVWGdacWREX284REhWcU9hd2R0MnhGeE5ORFVLMUtYVDlsMUhOZENEVFJTdlN3bEtRTlBnUE9v?oc=5",
+      "summary": "\"I haven't read 80,000 books like KCR has\": Telangana CM defends climate focus at Bharat Summit 2026, hits out at KTR over water crisis  indiagazette.com",
+      "image": "https://picsum.photos/seed/801/640/360",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "titleTe": "\"I haven't read 80,000 books like KCR has\": Telangana CM defends climate focus at Bharat Summit 2026, hits out at KTR over water crisis - indiagazette.com",
+      "summaryEn": "\"I haven't read 80,000 books like KCR has\": Telangana CM defends climate focus at Bharat Summit 2026, hits out at KTR over water crisis  indiagazette.com",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.474Z"
     },
     {
       "sourceId": "gn-hyderabad-infra",
@@ -659,17 +434,34 @@
       "summary": "KNR Constructions Says GHMC Revokes ₹157.55 Crore LoA | Market News & Analysis  Multibagg AI",
       "image": "https://picsum.photos/seed/30/640/360",
       "publishedAt": "2026-11-05T08:00:00.000Z",
-      "titleTe": "KNR కట్టولములు GHMC ఆదేశానికి ₹157.55 కోట్లు రద్దు చేసినట్లు తెలిపింది",
-      "summaryEn": "KNR Constructions announced that the GHMC has revoked a Letter of Acceptance worth ₹157.55 Crore.",
-      "summaryTe": "KNR కట్టولములు GHMC యొక్క ₹157.55 కోట్లు విలువైన ఆమోద పత్రాన్ని రద్దు చేసినట్లు ప్రకటించింది. ఇది అభివృద్ధి మెట్లపై ప్రభావం చూపుతోంది.",
+      "titleTe": "KNR నిర్మాణాలు GHMC నుండి ₹157.55 కోట్ల LoA ఎత్తివేసింది",
+      "summaryEn": "KNR Constructions has claimed that GHMC revoked a Letter of Acceptance worth ₹157.55 crores.",
+      "summaryTe": "KNR నిర్మాణాలు GHMC ₹157.55 కోట్ల LoA ను రద్దు చేసిందని ప్రకటించింది. ఇది ఒక ప్రాజెక్టు నేపథ్య పైన ప్రభావం చూపుతుంది.",
       "relevanceScore": 7,
       "tags": [
-        "KNR Constructions",
+        "KNR",
         "GHMC",
-        "Hyderabad",
-        "finance"
+        "Hyderabad"
       ],
-      "processedAt": "2027-01-02T09:28:58.948Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
+    },
+    {
+      "sourceId": "gn-hyderabad-news",
+      "sourceName": "Google News — Hyderabad",
+      "category": "politics",
+      "language": "en",
+      "title": "Telangana announces ₹84,790 crore action plan for Hyderabad’s development - News On AIR",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlJlSXMzNGdZekVRNEZBQ1J6bC1HVTliaE5PaGdZUGVwZHlydjhvX3BsUS1MUnVRdm5CdFlpdDdrOHhCVUNOOXV0QWtzT00yTllaazJOTVI0T1FBSlVBeDBzYU1QNXRZSGNpRmlVTWtwTnJrNHlPcURWYThhTlFRNEZoVzhMMTluTEFPS3lPTVliZHoxYTM3ZHBYcDRwNEgwV2tGVlVZdnI?oc=5",
+      "realLink": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMlJlSXMzNGdZekVRNEZBQ1J6bC1HVTliaE5PaGdZUGVwZHlydjhvX3BsUS1MUnVRdm5CdFlpdDdrOHhCVUNOOXV0QWtzT00yTllaazJOTVI0T1FBSlVBeDBzYU1QNXRZSGNpRmlVTWtwTnJrNHlPcURWYThhTlFRNEZoVzhMMTluTEFPS3lPTVliZHoxYTM3ZHBYcDRwNEgwV2tGVlVZdnI?oc=5",
+      "summary": "Telangana announces ₹84,790 crore action plan for Hyderabad’s development  News On AIR",
+      "image": "https://picsum.photos/seed/233/640/360",
+      "publishedAt": "2026-10-31T07:00:00.000Z",
+      "titleTe": "Telangana announces ₹84,790 crore action plan for Hyderabad’s development - News On AIR",
+      "summaryEn": "Telangana announces ₹84,790 crore action plan for Hyderabad’s development  News On AIR",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.474Z"
     },
     {
       "sourceId": "gn-hyderabad-infra",
@@ -682,38 +474,34 @@
       "summary": "KNR Construction Faces Cancellation Of ₹157.55 Crore GHMC Hyderabad Project  Sahi",
       "image": "https://picsum.photos/seed/369/640/360",
       "publishedAt": "2026-10-27T07:00:00.000Z",
-      "titleTe": "KNR కట్టల నిర్మాణాన్ని ₹157.55 కోట్లు GHMC హెచ్చరిక పొందింది",
-      "summaryEn": "KNR Construction is facing the cancellation of a ₹157.55 Crore project from GHMC in Hyderabad.",
-      "summaryTe": "KNR కట్టల నిర్మాణం తెలంగాణలో GHMC నుండి ₹157.55 కోట్లు విలువైన ప్రాజెక్టు రద్దుకు గురవుతోంది. ఇది సంస్థపై ప్రతికూల పరిణామాలను కలిగించవచ్చు.",
+      "titleTe": "KNR నిర్మాణాలు ₹157.55 కోట్ల GHMC ప్రాజెక్టును రద్దు చేయాలని ఎదుర్కొంటుంది",
+      "summaryEn": "KNR Construction faces the cancellation of a ₹157.55 crore project by GHMC in Hyderabad.",
+      "summaryTe": "KNR నిర్మాణాలు హైద‌రాబాద్ లో GHMC ద్వారా ₹157.55 కోట్ల ప్రాజెక్టును రద్దు చేసే కష్టాలను ఎదుర్కొంటుంది. ఇది కంపెనీకి ఎటువంటి ప్రభావం చూపుతుంది.",
       "relevanceScore": 7,
       "tags": [
-        "KNR Construction",
-        "GHMC",
+        "KNR",
         "Hyderabad",
-        "cancel"
+        "construction"
       ],
-      "processedAt": "2027-01-02T09:28:58.948Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
     },
     {
-      "sourceId": "gn-prabhas",
-      "sourceName": "Google News — Prabhas",
+      "sourceId": "gn-ram-charan-ntr",
+      "sourceName": "Google News — Ram Charan & Jr NTR",
       "category": "entertainment",
       "language": "en",
-      "title": "Prabhas Birthday: Fauzi New Poster Out, Glimpse To Release Soon; Kalki 2 BTS Sends 'Bhairava' Fans Into A Frenzy - ETV Bharat",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMTZ3R3hxbmZDZjU3V3J4emxEa2UxTk10WnYxU3g5UkJqUDdrTHhrSUNPMzhzYUxUWXFZWkZkMVI1VkROcjlNdnZRMnFKVUVBd1gteC1KRDBsYVhxWjNKdmg5RHlXSnFKSjY3cEVFalk2QXZXRVpfdW0xYTZqczZtX0JiUGh2UXkxSnkzM01XQk1MR3pLWTdpRVRNcUNULTFfT0ZHdzB0bzJqcjdsSkExT3FLV1NFcmEtbU9Vbk8tSVhIN2dicFBvZHNlSEdLV1l0b3RweDlET0NuV3VOVVFpZlpfVlRGRGdiRDlkUNIB8gFBVV95cUxPakt2Q3J1SGN0NW85UFhac0NjbHltNG9vZGY4Mjd6M01QaFVyWU5IbHEtRHNEQS05VkxBZGVCdnZqdWpvMkVkemFodFByRmdhOGR3TXBnZHFwQUI4TTI0cGJ2NEZSUHVQanRQRmR4enBJOUVEYVd2NnNXWmxZU3NpVnMyQkRnU0ZQRmZyQXVEaDJsVHh5bUdURXFPWF9rc2FVYnV6bVg4eTFVNnEtYUsxeWFzRmZEaHYtTXNyd1FRQVpJOGJ0aG5KQnhJRVFST01lbkdlM1Z6amx5SnVRdkVIRXlJVDcwNG95ZjRQX05UQ2NnQQ?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMTZ3R3hxbmZDZjU3V3J4emxEa2UxTk10WnYxU3g5UkJqUDdrTHhrSUNPMzhzYUxUWXFZWkZkMVI1VkROcjlNdnZRMnFKVUVBd1gteC1KRDBsYVhxWjNKdmg5RHlXSnFKSjY3cEVFalk2QXZXRVpfdW0xYTZqczZtX0JiUGh2UXkxSnkzM01XQk1MR3pLWTdpRVRNcUNULTFfT0ZHdzB0bzJqcjdsSkExT3FLV1NFcmEtbU9Vbk8tSVhIN2dicFBvZHNlSEdLV1l0b3RweDlET0NuV3VOVVFpZlpfVlRGRGdiRDlkUNIB8gFBVV95cUxPakt2Q3J1SGN0NW85UFhac0NjbHltNG9vZGY4Mjd6M01QaFVyWU5IbHEtRHNEQS05VkxBZGVCdnZqdWpvMkVkemFodFByRmdhOGR3TXBnZHFwQUI4TTI0cGJ2NEZSUHVQanRQRmR4enBJOUVEYVd2NnNXWmxZU3NpVnMyQkRnU0ZQRmZyQXVEaDJsVHh5bUdURXFPWF9rc2FVYnV6bVg4eTFVNnEtYUsxeWFzRmZEaHYtTXNyd1FRQVpJOGJ0aG5KQnhJRVFST01lbkdlM1Z6amx5SnVRdkVIRXlJVDcwNG95ZjRQX05UQ2NnQQ?oc=5",
-      "summary": "Prabhas Birthday: Fauzi New Poster Out, Glimpse To Release Soon; Kalki 2 BTS Sends 'Bhairava' Fans Into A Frenzy  ETV Bharat",
-      "image": "https://picsum.photos/seed/378/640/360",
-      "publishedAt": "2026-10-23T07:00:00.000Z",
-      "titleTe": "ప్రభాస్ పుట్టిన రోజు: ఫౌజీ నూతన పోస్టర్ వెలువడింది",
-      "summaryEn": "A new poster for Prabhas' film 'Fauzi' has been released as part of his birthday celebrations.",
-      "summaryTe": "ప్రభాస్ పుట్టినదినం సందర్భంగా, 'ఫౌజీ' సినిమా కోసం కొత్త పోస్టర్ విడుదలైంది. 'కల్కి 2' బాలీవుడ్ ప్రేమికులను ఉత్కంఠగా ఉంచింది.",
-      "relevanceScore": 9,
-      "tags": [
-        "Prabhas",
-        "Movies"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
+      "title": "Prabhas, Jr NTR, Yash and Ram Charan’s Fascination With English Film Titles | Filmfare.com - Filmfare",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMmNCRGxnUTUyWXRGNWp3Y3ZUaS1xbGppM3k1QmFtX1pQWlNDdE55TFZ1X2VmY1ZmSExNWkp2TjE3YjQ5T1hGR2NFV0VfTUtReEFVOURNTUpLQ0ZTVHRSQk9xVFF2UGhUV2JyX01YRTJzX3FRNzdxT2ozeU5kOXYzSkgweHdXTW9kMUlrV3loRERUYkxzZEY2cFlhSEtQUnp4bTlCZk5ENi1WbmNJNFp1YUlKQ0NFN25jNEpB0gG6AUFVX3lxTE1jaUR0WGdBeDVFdkphN09zLWFMM1ozWDZ1TU1YVGtFdTdYLTBlUXlEeG9CQlRIVC12UVZQMl9Bd29oVVN2Y2NMU3Q5N2luYUFKU3dzTHZJOTducnFSWGJDV2hRU1RWejBmVU02VHNHVjlDa3dINXN4RmpIZmh4QzZlWVZrc01QR0d5YmVBM0REbHV5bVJpbmE2R2VxaVRkUFlWU2hFWTRqWDg3VHNvZS1QMl80d19zRDdXZw?oc=5",
+      "realLink": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMmNCRGxnUTUyWXRGNWp3Y3ZUaS1xbGppM3k1QmFtX1pQWlNDdE55TFZ1X2VmY1ZmSExNWkp2TjE3YjQ5T1hGR2NFV0VfTUtReEFVOURNTUpLQ0ZTVHRSQk9xVFF2UGhUV2JyX01YRTJzX3FRNzdxT2ozeU5kOXYzSkgweHdXTW9kMUlrV3loRERUYkxzZEY2cFlhSEtQUnp4bTlCZk5ENi1WbmNJNFp1YUlKQ0NFN25jNEpB0gG6AUFVX3lxTE1jaUR0WGdBeDVFdkphN09zLWFMM1ozWDZ1TU1YVGtFdTdYLTBlUXlEeG9CQlRIVC12UVZQMl9Bd29oVVN2Y2NMU3Q5N2luYUFKU3dzTHZJOTducnFSWGJDV2hRU1RWejBmVU02VHNHVjlDa3dINXN4RmpIZmh4QzZlWVZrc01QR0d5YmVBM0REbHV5bVJpbmE2R2VxaVRkUFlWU2hFWTRqWDg3VHNvZS1QMl80d19zRDdXZw?oc=5",
+      "summary": "Prabhas, Jr NTR, Yash and Ram Charan’s Fascination With English Film Titles | Filmfare.com  Filmfare",
+      "image": "https://picsum.photos/seed/892/640/360",
+      "publishedAt": "2026-10-26T07:00:00.000Z",
+      "titleTe": "Prabhas, Jr NTR, Yash and Ram Charan’s Fascination With English Film Titles | Filmfare.com - Filmfare",
+      "summaryEn": "Prabhas, Jr NTR, Yash and Ram Charan’s Fascination With English Film Titles | Filmfare.com  Filmfare",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.473Z"
     },
     {
       "sourceId": "gn-ott-aha",
@@ -726,58 +514,12 @@
       "summary": "The Paradise to Dorothy: Watch these latest Tamil, Malayalam, Telugu and Kannada OTT releases on Netflix,  The Economic Times",
       "image": "https://picsum.photos/seed/765/640/360",
       "publishedAt": "2026-10-23T07:00:00.000Z",
-      "titleTe": "పారడైజ్ నుంచి డోరథీ: Netflix‌లో తాజా OTT విడుదలలు",
-      "summaryEn": "Recent OTT releases in Tamil, Malayalam, Telugu, and Kannada on Netflix, including 'The Paradise' and 'Dorothy'.",
-      "summaryTe": "Netflixలో తాజా OTT విడుదలలలో 'పారడైస్' మరియు 'డోరథీ' ఉన్నాయి. తదితర భాషల సినిమాలు కూడా అందుబాటులో ఉన్నాయి.",
-      "relevanceScore": 7,
-      "tags": [
-        "OTT",
-        "Netflix"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
-    },
-    {
-      "sourceId": "gn-ap-ysrcp-jagan",
-      "sourceName": "Google News — AP YSRCP Jagan",
-      "category": "politics",
-      "language": "en",
-      "title": "BJP wary as YSRCP's Jagan Mohan Reddy hints at shift towards INDIA bloc in Andhra Pradesh | India News - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQjk2bWN1NEFUQmNNTnRsWlgzSUlLcHVkdGtacmlkR2dsSHFyRzhJamF1cmlPVXFaamh2a2hFZkxfSkJ3OWY5VHcwWXNtOVJ5OUt3cW5RLUIza2lkdVc1TVBwT3NleDVXNnZ4NVJtcXpKSTBuNGRMM3puNXBpS2ZVakY1TmUwY094b1hGalpWdlhBNUNnV0pJQWM0OTZnZlF5MkJGSm12d01pQW9HUHhNT0M1MmcyTks3TFVkWXBodmVlLTAw0gHKAUFVX3lxTE9KQ0lmYnBVVEQyQ0NiemlSbWhFdGdocnBIMzVUWE85Wk1Wb1FfT3RCR3lyNy1qdk5Bb0F5VS1RUGFxak5LcnZWWTNtMTZEc3hIaXh4dzhwVzljellBYmV0czk3QXhYMUhrMDlKcW9oZ3FyT3pYcmFXZ1RfTF9ia2l6aW9RQWFyWS1NMDdmbk5Sd181ejM0TVRteUpWMHR3cEdqYnRvbmU4QVZCdHI4REUzWVJNaFFlTEQ4Uk8wYWttNXR0MTFZNkhsUGc?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQjk2bWN1NEFUQmNNTnRsWlgzSUlLcHVkdGtacmlkR2dsSHFyRzhJamF1cmlPVXFaamh2a2hFZkxfSkJ3OWY5VHcwWXNtOVJ5OUt3cW5RLUIza2lkdVc1TVBwT3NleDVXNnZ4NVJtcXpKSTBuNGRMM3puNXBpS2ZVakY1TmUwY094b1hGalpWdlhBNUNnV0pJQWM0OTZnZlF5MkJGSm12d01pQW9HUHhNT0M1MmcyTks3TFVkWXBodmVlLTAw0gHKAUFVX3lxTE9KQ0lmYnBVVEQyQ0NiemlSbWhFdGdocnBIMzVUWE85Wk1Wb1FfT3RCR3lyNy1qdk5Bb0F5VS1RUGFxak5LcnZWWTNtMTZEc3hIaXh4dzhwVzljellBYmV0czk3QXhYMUhrMDlKcW9oZ3FyT3pYcmFXZ1RfTF9ia2l6aW9RQWFyWS1NMDdmbk5Sd181ejM0TVRteUpWMHR3cEdqYnRvbmU4QVZCdHI4REUzWVJNaFFlTEQ4Uk8wYWttNXR0MTFZNkhsUGc?oc=5",
-      "summary": "BJP wary as YSRCP's Jagan Mohan Reddy hints at shift towards INDIA bloc in Andhra Pradesh | India News  Hindustan Times",
-      "image": "https://picsum.photos/seed/581/640/360",
-      "publishedAt": "2026-10-19T07:00:00.000Z",
-      "titleTe": "బీజేపీ యస్‌రిసిపి జగ్గన్ మోహన్ రెడ్డి INDIA బ్లాక్ వైపు మలుపు గురించి భావిస్తున్నందున జాగ్రత్తగా ఉంది",
-      "summaryEn": "The BJP is cautious as YSRCP's Jagan Mohan Reddy hints at a shift towards the INDIA bloc in Andhra Pradesh.",
-      "summaryTe": "యస్‌సీ పి జగ్గన్ మోహన్ రెడ్డి Andhra Pradeshలో INDIA బ్లాక్ వైపు మలుపు గురించి చైనా చర్చిస్తున్నందున బీజేపీ జాగ్రత్తగా ఉంది. ఇది స్థానిక రాజకీయాల్లో కీలక మార్పులకు దారితీయవచ్చు.",
-      "relevanceScore": 9,
-      "tags": [
-        "politics",
-        "YS RCP",
-        "Andhra Pradesh"
-      ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
-    },
-    {
-      "sourceId": "gn-tirumala",
-      "sourceName": "Google News — Tirumala TTD",
-      "category": "spiritual",
-      "language": "en",
-      "title": "TTD Chairman Lauds Srivari Sevaks for successful management of laddu prasadam counters - TTD News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmxkUEpGSkxTb0ZwQTJDaHN0THhtTXNtLTA4Wmh6cHBWd292Wm8xUE9BVk1YTVBPdlRWLWxHaXpTbXBoUWc0R1plTE9SeG1NS2RGZjUwcjQ5aTlwZmVwUjBwU0ZGZVNEWGdEd1pzbERCWHJOUTVsOEFnWEJxVnhodlNyZkdFYzV5WGV0c1U2dTNfY29IXzV0b3JNbTVhVWY3cmtsTVlYVldGN3Z4V0xMQ19Mbw?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbmxkUEpGSkxTb0ZwQTJDaHN0THhtTXNtLTA4Wmh6cHBWd292Wm8xUE9BVk1YTVBPdlRWLWxHaXpTbXBoUWc0R1plTE9SeG1NS2RGZjUwcjQ5aTlwZmVwUjBwU0ZGZVNEWGdEd1pzbERCWHJOUTVsOEFnWEJxVnhodlNyZkdFYzV5WGV0c1U2dTNfY29IXzV0b3JNbTVhVWY3cmtsTVlYVldGN3Z4V0xMQ19Mbw?oc=5",
-      "summary": "TTD Chairman Lauds Srivari Sevaks for successful management of laddu prasadam counters  TTD News",
-      "image": "https://picsum.photos/seed/310/640/360",
-      "publishedAt": "2026-10-12T07:00:00.000Z",
-      "titleTe": "TTD అధ్యక్షుడు లడ్డు ప్రసాద కౌంటర్ల నిర్వహణకు సిరివారి సేవాకులను ప్రశంసించారు",
-      "summaryEn": "The TTD Chairman praised the Srivari Sevaks for their successful management of laddu prasadam counters.",
-      "summaryTe": "TTD అధ్యక్షుడు లడ్డు ప్రసాదం కౌంటర్ల విజయవంతమైన నిర్వహణకు సిరివారి సేవాకులను ప్రశంసించారు. ఇది భక్తులకు అందరికి ఆనందాన్ని కలిగించింది.",
-      "relevanceScore": 6,
-      "tags": [
-        "Spiritual",
-        "Tirumala"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
+      "titleTe": "The Paradise to Dorothy: Watch these latest Tamil, Malayalam, Telugu and Kannada OTT releases on Netflix, - The Economic Times",
+      "summaryEn": "The Paradise to Dorothy: Watch these latest Tamil, Malayalam, Telugu and Kannada OTT releases on Netflix,  The Economic Times",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.473Z"
     },
     {
       "sourceId": "gn-consumer-rights",
@@ -790,16 +532,16 @@
       "summary": "India Consumer Scam Report 2026  GSMA",
       "image": "https://picsum.photos/seed/192/640/360",
       "publishedAt": "2026-10-06T07:00:00.000Z",
-      "titleTe": "భారత కస్టమర్ స్కామ్ నివేదిక 2026",
-      "summaryEn": "The report outlines the findings related to consumer scams in India for the year 2026.",
-      "summaryTe": "2026 సంవత్సరానికి సంబంధించి భారత దేశంలో వినియోగదారు మోసాలపై ఆవిష్కరించిన నివేదిక అందించబడింది. ఇందులో ముఖ్యమైన విషయాలను కవర్ చేస్తూ ఉంది.",
-      "relevanceScore": 6,
+      "titleTe": "భారత వినియోగదారుల మోసాల నివేదిక 2026",
+      "summaryEn": "The report discusses consumer scams in India for the year 2026.",
+      "summaryTe": "2026 సంవత్సరంలో భారతదేశంలో వినియోగదారుల మోసాల గురించి ఈ నివేదిక చర్చిస్తుంది. ఇది వినియోగదారులపై అవగాహన పెంచడానికి ఒక అవకాశం.",
+      "relevanceScore": 7,
       "tags": [
         "consumer rights",
         "scams",
         "India"
       ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
     },
     {
       "sourceId": "gn-hyderabad-infra",
@@ -812,17 +554,16 @@
       "summary": "GHMC Standing Committee approves revised H-CITI project around KBR Park  Telangana Today",
       "image": "https://picsum.photos/seed/782/640/360",
       "publishedAt": "2026-10-03T07:00:00.000Z",
-      "titleTe": "GHMC స్థాయికొత్త ప్రణాళిక KBR పార్క్ ద్వారా ఆమోదం",
-      "summaryEn": "The GHMC Standing Committee has approved the revised H-CITI project around KBR Park, aimed at improving urban infrastructure.",
-      "summaryTe": "GHMC స్థాయికొత్త కమిటీ KBR పార్క్ చుట్టుపక్కల సవరించిన H-CITI ప్రాజెక్టు ఆమోదించింది. ఇది నగర మౌలిక వసతులను మెరుగుపరచడానికి ఉద్దేశించబడింది.",
+      "titleTe": "GHMC మౌలిక సదుపాయాల చీకటి నివేదిక: పునరావాస ప్రాజెక్ట్ 승인",
+      "summaryEn": "The GHMC Standing Committee has approved a revised H-CITI project around KBR Park.",
+      "summaryTe": "GHMC స్టాండింగ్ కమిటీ KBR పార్కు చుట్టూ ఎచ్-సిటీ ప్రాజెక్టును ఆమోదించింది. ఇది మౌలిక వస్తువు అభివృద్ధికి మార్గాన్ని కల్పిస్తుంది.",
       "relevanceScore": 8,
       "tags": [
         "GHMC",
-        "KBR Park",
-        "infrastructure",
-        "Hyderabad"
+        "Hyderabad",
+        "infrastructure"
       ],
-      "processedAt": "2027-01-02T09:28:58.948Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
     },
     {
       "sourceId": "gn-telangana-brs",
@@ -835,16 +576,12 @@
       "summary": "'Telangana will see a BRS government again, no alliance with BJP': KTR at India Today Conclave  The South First",
       "image": "https://picsum.photos/seed/171/640/360",
       "publishedAt": "2026-10-01T07:00:00.000Z",
-      "titleTe": "కేటీఆర్ బీజేపీతో ఏయే ఐక్యంతో కేకే బీఆర్‌ఎస్ ప్రభుత్వాన్ని మరోసారి చూడాలని చెప్పారు",
-      "summaryEn": "KTR expressed confidence that Telangana will see a BRS government again, with no alliance with BJP.",
-      "summaryTe": "కేటీఆర్ తెలంగాణలో మరలా BRS ప్రభుత్వం చూడాలని ప్రగతి వ్యక్తం చేశారు. బీజేపీతో ఏఁఁక్య ఉంటుందనే అభిప్రాయాన్ని వ్యక్తం చేశారు.",
-      "relevanceScore": 8,
-      "tags": [
-        "politics",
-        "Telangana",
-        "BRS"
-      ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
+      "titleTe": "'Telangana will see a BRS government again, no alliance with BJP': KTR at India Today Conclave - The South First",
+      "summaryEn": "'Telangana will see a BRS government again, no alliance with BJP': KTR at India Today Conclave  The South First",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.474Z"
     },
     {
       "sourceId": "gn-ap-farmers",
@@ -857,36 +594,12 @@
       "summary": "Union Minister Shri Shivraj Chouhan Calls for Data-Driven Planning, Timely Procurement and Scientific Monitoring for Rabi Season 2026  Press Information Bureau",
       "image": "https://picsum.photos/seed/357/640/360",
       "publishedAt": "2026-09-28T07:00:00.000Z",
-      "titleTe": "యూనియన్ మంత్రి డేటా ఆధారిత ప్రణాళికకు పిలుపు",
-      "summaryEn": "Union Minister Shivraj Chouhan called for data-driven planning and timely procurement for the Rabi season 2026.",
-      "summaryTe": "యూనియన్ మంత్రి శివరాజ్ చౌహాన్ Rabi సీజన్ 2026 కోసం డేటా ఆధారిత ప్రణాళిక మరియు సమయానికి కొనుగోళ్ళను సంధించమని పిలుపునిచ్చారు. రైతులకు ఇది కీలకమైన సలు అవసరాన్ని కలిగించవచ్చు.",
+      "titleTe": "Union Minister Shri Shivraj Chouhan Calls for Data-Driven Planning, Timely Procurement and Scientific Monitoring for Rabi Season 2026 - Press Information Bureau",
+      "summaryEn": "Union Minister Shri Shivraj Chouhan Calls for Data-Driven Planning, Timely Procurement and Scientific Monitoring for Rabi Season 2026  Press Information Bureau",
+      "summaryTe": "",
       "relevanceScore": 5,
-      "tags": [
-        "Farmers",
-        "Politics"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
-    },
-    {
-      "sourceId": "gn-prabhas",
-      "sourceName": "Google News — Prabhas",
-      "category": "entertainment",
-      "language": "en",
-      "title": "Prabhas’ upcoming films Spirit and Fauzi spark fresh buzz, fans eagerly await Kalki 2 and Salaar 2 - Adgully",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcWhzcmdubEJNd0k2Q0w4NnB5SS1rS2F3VVlKenh5d1RwQnU0RHpCd2xQTzdsSS1CeXBPcjhyc2FhazY5bGNhMThUT2o4cFljR2JlX1BPMVJCN3FTQjdNaXJnMUQtZXNxdWJIQzRObHUxcnEydFdNUWNreHpaSTlETVU5UV91akpLay11LVpYTTZRSjFWejZjN1ZhVGJjRnJnNmdHY2FQczNqaHp1UU9sd1ZSaVJfVGhqb2x0Snk0VWM5TmV5cXA2MGdyMA?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcWhzcmdubEJNd0k2Q0w4NnB5SS1rS2F3VVlKenh5d1RwQnU0RHpCd2xQTzdsSS1CeXBPcjhyc2FhazY5bGNhMThUT2o4cFljR2JlX1BPMVJCN3FTQjdNaXJnMUQtZXNxdWJIQzRObHUxcnEydFdNUWNreHpaSTlETVU5UV91akpLay11LVpYTTZRSjFWejZjN1ZhVGJjRnJnNmdHY2FQczNqaHp1UU9sd1ZSaVJfVGhqb2x0Snk0VWM5TmV5cXA2MGdyMA?oc=5",
-      "summary": "Prabhas’ upcoming films Spirit and Fauzi spark fresh buzz, fans eagerly await Kalki 2 and Salaar 2  Adgully",
-      "image": "https://picsum.photos/seed/127/640/360",
-      "publishedAt": "2026-09-19T07:00:00.000Z",
-      "titleTe": "ప్రభాస్’ రాబోయే సినిమాలు స్పిరిట్ మరియు ఫౌజీ ఆశలను ప్రేరేపిస్తున్నాయి",
-      "summaryEn": "Prabhas' upcoming films 'Spirit' and 'Fauzi' are generating fresh buzz as fans eagerly await 'Kalki 2' and 'Salaar 2'.",
-      "summaryTe": "ప్రభాస్ యొక్క రాబోయే చిత్రాలు 'స్పిరిట్' మరియు 'ఫౌజీ' కొత్త ఉత్సాహాన్ని ప్రేరేపిస్తున్నాయి. అభిమానులు 'కల్కి 2' మరియు 'సలార్ 2' కోసం ఆసక్తిగా ఉన్నారు.",
-      "relevanceScore": 9,
-      "tags": [
-        "Prabhas",
-        "Movies"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.474Z"
     },
     {
       "sourceId": "gn-telugu-temples",
@@ -899,59 +612,70 @@
       "summary": "Happy Varamahalakshmi Festival 2026: Date, significance, puja ritual, story behind festival  IBTimes India",
       "image": "https://picsum.photos/seed/34/640/360",
       "publishedAt": "2026-08-21T07:00:00.000Z",
-      "titleTe": "వరమహాలక్ష్మీ పండుగ 2026: తేదీ, ప్రాముఖ్యత, పూజా కార్యక్రమం",
-      "summaryEn": "The article details the date, significance, and rituals associated with the Varamahalakshmi Festival 2026.",
-      "summaryTe": "ఈ ఆర్టికల్ 2026లో వరమహాలక్ష్మీ పండుగకు సంబంధించిన తేదీ, ప్రాముఖ్యత మరియు పూజా విధానాలను వివరించింది. ఇది మీకు తెలియని విషయాలను అందిస్తుంది.",
-      "relevanceScore": 8,
+      "titleTe": "వరమహాలక్ష్మి పండుగ 2026: తేదీ, ప్రాముఖ్యత, పూజా విధానం",
+      "summaryEn": "The article explains the date, significance, and rituals associated with the Varamahalakshmi Festival in 2026.",
+      "summaryTe": "2026 లో వరమహాలక్ష్మీ పండుగకు సంబంధించిన తేదీ, ప్రాముఖ్యత, మరియు పూజా విధానాలను వివరించింది. ఈ పండుగ పురాణాల్లో ముఖ్యనేత.",
+      "relevanceScore": 9,
       "tags": [
         "festival",
-        "spiritual",
-        "Varamahalakshmi"
+        "Varamahalakshmi",
+        "spiritual"
       ],
-      "processedAt": "2027-01-02T09:29:22.618Z"
+      "processedAt": "2027-01-02T19:02:01.493Z"
     },
     {
-      "sourceId": "gn-prabhas",
-      "sourceName": "Google News — Prabhas",
+      "sourceId": "gn-ap-chandrababu",
+      "sourceName": "Google News — AP Chandrababu TDP",
+      "category": "politics",
+      "language": "en",
+      "title": "Andhra Pradesh FDI Surges Six-Fold Under TDP Govt - Rediff MoneyWiz",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcS1LQi0zX0hjRTBNOVNab0JXYWgzblZ3T2NHT2N5YkFJdFRtazRvUjdCdWo1ZTl5clJHR3p3VHp4cWhfZEVJcHZ4cUIzNkIwaEo4NlY3OUprRzB1QUlzSkFUVHdfMEdROWxxYVhkd1Q0Ny03U1RXOFdpZ2lkRWVJREVpQ1JPVm9ZMnJHcGFNZXpZVVpVa1lnYWJjNFdaa0t3QmJz0gGoAUFVX3lxTE5vR2YtTzNmMFYtMk83Ym8xdmx1cFJqQ3hVMzgtZVJCZ09mRlVPNXo3UkJQSE5XLXJjcUh3U1F3Mi1NWDlCcE1ZZnlacnVLdmNvNEtsNS1DQ0dVcEZsdEF1YVFCNWhwdW5MSDNWamozY0tJV3g0aURKQXJFZ1NnbUJTMWd5UE80VV9rWjNPYWJTMU92OWdqaWt4ZW8xYURUTzAyQ21uWThCRQ?oc=5",
+      "realLink": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcS1LQi0zX0hjRTBNOVNab0JXYWgzblZ3T2NHT2N5YkFJdFRtazRvUjdCdWo1ZTl5clJHR3p3VHp4cWhfZEVJcHZ4cUIzNkIwaEo4NlY3OUprRzB1QUlzSkFUVHdfMEdROWxxYVhkd1Q0Ny03U1RXOFdpZ2lkRWVJREVpQ1JPVm9ZMnJHcGFNZXpZVVpVa1lnYWJjNFdaa0t3QmJz0gGoAUFVX3lxTE5vR2YtTzNmMFYtMk83Ym8xdmx1cFJqQ3hVMzgtZVJCZ09mRlVPNXo3UkJQSE5XLXJjcUh3U1F3Mi1NWDlCcE1ZZnlacnVLdmNvNEtsNS1DQ0dVcEZsdEF1YVFCNWhwdW5MSDNWamozY0tJV3g0aURKQXJFZ1NnbUJTMWd5UE80VV9rWjNPYWJTMU92OWdqaWt4ZW8xYURUTzAyQ21uWThCRQ?oc=5",
+      "summary": "Andhra Pradesh FDI Surges Six-Fold Under TDP Govt  Rediff MoneyWiz",
+      "image": "https://picsum.photos/seed/940/640/360",
+      "publishedAt": "2026-08-06T07:00:00.000Z",
+      "titleTe": "Andhra Pradesh FDI Surges Six-Fold Under TDP Govt - Rediff MoneyWiz",
+      "summaryEn": "Andhra Pradesh FDI Surges Six-Fold Under TDP Govt  Rediff MoneyWiz",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.473Z"
+    },
+    {
+      "sourceId": "gn-ram-charan-ntr",
+      "sourceName": "Google News — Ram Charan & Jr NTR",
       "category": "entertainment",
       "language": "en",
-      "title": "Prabhas Fans Decode Kalki 2 Clue From Phone Wallpaper As Spirit Update Goes Viral - News18",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV1RPZnhtM3FCOC1ndGtMUERXTTdoc2tGUjFFRjVtZGk1dk5pMXAwR19KRHlfT2c1ak1kMWRITDUzMVJNcEhnQWhVNThGM2ZfVEc1LWZxYWNGRE5kVHU2enRDZUxOYVNremRJWU15Z1B6WG5IWTVTSE5rN1M1RkF2MlI5U0VQQVd5cDNfNlBlaUNpT1dBQUlqTTBtODZGVEx1QW1QbXhPcUQ5cTB2SGl1MFRCYXotUnpFT01fS2lfdHFodVB2b0J1Z1g1NnhZUzI1cFBkelpKRjJwaWxDQlHSAeMBQVVfeXFMT0ItNHRGSEljTVlWSU1YeEV5Y0dvWjZ0ajlFUnk0bUYzRkpyODYzSFFaNm51ZWhzZDE2dzdoeEJwUmxiSUxDZVFCemNCUjB4blB0cVllUExJeDlsRjZfMWEyWkpRVFl0aTAxbGY1bzN2VHFIUV9udkgwYTk1T0VTZWNKaS1zZWswOWV1LXI4SDRGc1IwVFEteG84UmhHeFNqWDhoWi1ZYVVpNUo2WmRFcVBUMjFlOEdxXzZPTzI0anpxZzJ3ZGt5OGxxWHVTU282UHByYzBTcGJRUWpudHcwa2NRdzg?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV1RPZnhtM3FCOC1ndGtMUERXTTdoc2tGUjFFRjVtZGk1dk5pMXAwR19KRHlfT2c1ak1kMWRITDUzMVJNcEhnQWhVNThGM2ZfVEc1LWZxYWNGRE5kVHU2enRDZUxOYVNremRJWU15Z1B6WG5IWTVTSE5rN1M1RkF2MlI5U0VQQVd5cDNfNlBlaUNpT1dBQUlqTTBtODZGVEx1QW1QbXhPcUQ5cTB2SGl1MFRCYXotUnpFT01fS2lfdHFodVB2b0J1Z1g1NnhZUzI1cFBkelpKRjJwaWxDQlHSAeMBQVVfeXFMT0ItNHRGSEljTVlWSU1YeEV5Y0dvWjZ0ajlFUnk0bUYzRkpyODYzSFFaNm51ZWhzZDE2dzdoeEJwUmxiSUxDZVFCemNCUjB4blB0cVllUExJeDlsRjZfMWEyWkpRVFl0aTAxbGY1bzN2VHFIUV9udkgwYTk1T0VTZWNKaS1zZWswOWV1LXI4SDRGc1IwVFEteG84UmhHeFNqWDhoWi1ZYVVpNUo2WmRFcVBUMjFlOEdxXzZPTzI0anpxZzJ3ZGt5OGxxWHVTU282UHByYzBTcGJRUWpudHcwa2NRdzg?oc=5",
-      "summary": "Prabhas Fans Decode Kalki 2 Clue From Phone Wallpaper As Spirit Update Goes Viral  News18",
-      "image": "https://picsum.photos/seed/539/640/360",
-      "publishedAt": "2026-06-21T07:00:00.000Z",
-      "titleTe": "ప్రభాస్ అభిమానులు 'కల్కి 2' క్లూ డీకోడ్‌ చేసారు",
-      "summaryEn": "Fans of Prabhas have decoded a clue related to 'Kalki 2' from a phone wallpaper.",
-      "summaryTe": "ప్రభాస్ యొక్క అభిమానులు, ఫోన్ వాల్ పేపర్ నుండి 'కల్కి 2' కి సంబంధించిన క్లూకు డీకోడ్ చేశారు. ఇది సోషల్ మీడియాలో వైరల్ అవుతోంది.",
-      "relevanceScore": 8,
-      "tags": [
-        "Prabhas",
-        "Kalki 2"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
+      "title": "List of 7 Tollywood actors who suffered serious injuries in 2026 - The Siasat Daily",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcV9LT0dEQklrVm5xX0xHV1h5Z1lFd0RoeDFwM1BvU3lNV0ZmSnVfbXF2dFVTR3JJYVZabWNNWEVXT3JwejdZR1o2VF9kUmwtYnhfSlBEcnBDX3loUmtENThMcXJ3bXY5TktEVF93Qmt3d1hmdEJTR212LU1DVDZyNUI3SGVMSVRiLTBENXM2RFIyRGR4MEJUVXBxcnE?oc=5",
+      "realLink": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcV9LT0dEQklrVm5xX0xHV1h5Z1lFd0RoeDFwM1BvU3lNV0ZmSnVfbXF2dFVTR3JJYVZabWNNWEVXT3JwejdZR1o2VF9kUmwtYnhfSlBEcnBDX3loUmtENThMcXJ3bXY5TktEVF93Qmt3d1hmdEJTR212LU1DVDZyNUI3SGVMSVRiLTBENXM2RFIyRGR4MEJUVXBxcnE?oc=5",
+      "summary": "List of 7 Tollywood actors who suffered serious injuries in 2026  The Siasat Daily",
+      "image": "https://picsum.photos/seed/237/640/360",
+      "publishedAt": "2026-08-01T07:00:00.000Z",
+      "titleTe": "List of 7 Tollywood actors who suffered serious injuries in 2026 - The Siasat Daily",
+      "summaryEn": "List of 7 Tollywood actors who suffered serious injuries in 2026  The Siasat Daily",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.473Z"
     },
     {
-      "sourceId": "gn-ott-amazon-disney",
-      "sourceName": "Google News — Amazon Disney Telugu",
-      "category": "ott",
+      "sourceId": "gn-ram-charan-ntr",
+      "sourceName": "Google News — Ram Charan & Jr NTR",
+      "category": "entertainment",
       "language": "en",
-      "title": "South OTT And Theatrical Releases This Week (June 8-14, 2026): Karuppu, Dridam, Varavu And More - Outlook India",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2lxSm9JSEhCM2owbW1DeG02cEh1cEREdDIzWUtkaEJRMEhQX1JILUxRaWxhdVBRZjFvekVmaURCanB4Q2FoSUpwcjZ5ZlR2a29sd1dneXBVWGdYV1hnZlpLaDZST2hrM1lkSXhIMk1tZG5ZWTlhVkU5NnMtVjNGbnJlZEdYU2pYcUtYMWNJZndxZ1Y5VGxOdGpHSGpSb0x1N0YwTDhTSG9mcmZZc2hYQjhsU0lTMTRHc0HSAccBQVVfeXFMTUZxdlFxYzNNbW5vZkkyU1RkNTFUc0FaQnlOUGp5alJqYjc0ZXJmOUx4VVFKdER2VGpOR0VaVTFUTTNrU3g1YVRVeFZLQTBfRjlOaENtREN0OW0tbVZKeVo2dFpGWEtQN2hkWnd1MDdEYVNfUEJUV05ySHZ0dTRwMGxoNkY1Vmp1UkRDd1VkVERJTzNXa3l2XzYzQ2Z3OHRiMDdLZVlGQmpCcURUS3MtdXNvdFJaUXhTcno0d3JlMDU5dTFObk9HWQ?oc=5",
-      "realLink": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV2lxSm9JSEhCM2owbW1DeG02cEh1cEREdDIzWUtkaEJRMEhQX1JILUxRaWxhdVBRZjFvekVmaURCanB4Q2FoSUpwcjZ5ZlR2a29sd1dneXBVWGdYV1hnZlpLaDZST2hrM1lkSXhIMk1tZG5ZWTlhVkU5NnMtVjNGbnJlZEdYU2pYcUtYMWNJZndxZ1Y5VGxOdGpHSGpSb0x1N0YwTDhTSG9mcmZZc2hYQjhsU0lTMTRHc0HSAccBQVVfeXFMTUZxdlFxYzNNbW5vZkkyU1RkNTFUc0FaQnlOUGp5alJqYjc0ZXJmOUx4VVFKdER2VGpOR0VaVTFUTTNrU3g1YVRVeFZLQTBfRjlOaENtREN0OW0tbVZKeVo2dFpGWEtQN2hkWnd1MDdEYVNfUEJUV05ySHZ0dTRwMGxoNkY1Vmp1UkRDd1VkVERJTzNXa3l2XzYzQ2Z3OHRiMDdLZVlGQmpCcURUS3MtdXNvdFJaUXhTcno0d3JlMDU5dTFObk9HWQ?oc=5",
-      "summary": "South OTT And Theatrical Releases This Week (June 8-14, 2026): Karuppu, Dridam, Varavu And More  Outlook India",
-      "image": "https://picsum.photos/seed/170/640/360",
-      "publishedAt": "2026-06-09T07:00:00.000Z",
-      "titleTe": "ఈ వారంలో సౌత్ OTT మరియు థియేట్రికల్ విడుదలలు (జూన్ 8-14, 2026)",
-      "summaryEn": "This article highlights the South OTT and theatrical releases for the week of June 8-14, 2026.",
-      "summaryTe": "ఈ ఆర్టికల్ జూన్ 8-14, 2026 వారానికి సౌత్ OTT మరియు థియేట్రికల్ విడుదలలను వెల్లడిస్తోంది. ప్రముఖ నటులతో కూడిన చిత్రాలను చర్చిస్తున్నారు.",
-      "relevanceScore": 7,
-      "tags": [
-        "OTT",
-        "movies",
-        "releases"
-      ],
-      "processedAt": "2027-01-02T09:29:22.617Z"
+      "title": "The Peddi question: Janhvi Kapoor has the projects, where are the performances? - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZzZiVl9QVHN3WVNPM1JmaXFVb3hBZkFsbjdzVW1JRVAyT29ReFNOM2ZuMUNDaDltUVc1QlpvT3ZWeG9VNUc0Qll1UkUyWjRkME9mRHV4cmtlM3kzVnFyc3dUaW9YaFN2eGVNbEVLZWhTRUdHQUptU0N5dnlxSWo3MngyVlgxNlUyWUdUUGhGaU12QnJ4T0VoOGxkVndaRzBaV1F1TmI3YkU2MFJqMkg2dGZOOER6RWdmYTlUdzhoUEdpV3BieVVVQ1JhZUduam5GR0hYblBTaDdZSHdTd0p6OTYwNzNuNDBRZmfSAe8BQVVfeXFMT3VDcUNrMFRyQjQyQXhkTkt5Q2FGemRUYmZpSUt0M0NBVTR2dmp6Z2JMOWNSbUdvcDFsZjFzVDBad1BPMkRsM0VNTkpPRzE4MHlZeGlSeVgxejNIdjF4Rzd5MDVPdFRPZWZRRXJOcTJCalNFM2t2cWo1T1pXeC05VUk4TlpyVTJjUFJCZ3FSY1cxOTI1R1hNbEFkNm9VY0pGcVJIRG9JeVFjT3BPeXJLbExkdVUyaUF1dGdMMV9SUmVxdGMtVTFOc2FfaU9fR2M2ZkMxR0pjU1l5Mm00X0k3bnpGM09vV3ZlQXR2MUUtbXM?oc=5",
+      "realLink": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZzZiVl9QVHN3WVNPM1JmaXFVb3hBZkFsbjdzVW1JRVAyT29ReFNOM2ZuMUNDaDltUVc1QlpvT3ZWeG9VNUc0Qll1UkUyWjRkME9mRHV4cmtlM3kzVnFyc3dUaW9YaFN2eGVNbEVLZWhTRUdHQUptU0N5dnlxSWo3MngyVlgxNlUyWUdUUGhGaU12QnJ4T0VoOGxkVndaRzBaV1F1TmI3YkU2MFJqMkg2dGZOOER6RWdmYTlUdzhoUEdpV3BieVVVQ1JhZUduam5GR0hYblBTaDdZSHdTd0p6OTYwNzNuNDBRZmfSAe8BQVVfeXFMT3VDcUNrMFRyQjQyQXhkTkt5Q2FGemRUYmZpSUt0M0NBVTR2dmp6Z2JMOWNSbUdvcDFsZjFzVDBad1BPMkRsM0VNTkpPRzE4MHlZeGlSeVgxejNIdjF4Rzd5MDVPdFRPZWZRRXJOcTJCalNFM2t2cWo1T1pXeC05VUk4TlpyVTJjUFJCZ3FSY1cxOTI1R1hNbEFkNm9VY0pGcVJIRG9JeVFjT3BPeXJLbExkdVUyaUF1dGdMMV9SUmVxdGMtVTFOc2FfaU9fR2M2ZkMxR0pjU1l5Mm00X0k3bnpGM09vV3ZlQXR2MUUtbXM?oc=5",
+      "summary": "The Peddi question: Janhvi Kapoor has the projects, where are the performances?  India Today",
+      "image": "https://picsum.photos/seed/815/640/360",
+      "publishedAt": "2026-06-05T07:00:00.000Z",
+      "titleTe": "The Peddi question: Janhvi Kapoor has the projects, where are the performances? - India Today",
+      "summaryEn": "The Peddi question: Janhvi Kapoor has the projects, where are the performances?  India Today",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.473Z"
     },
     {
       "sourceId": "gn-ott-aha",
@@ -964,15 +688,30 @@
       "summary": "OTT releases this week: New Tamil, Telugu, Malayalam, Kannada movies, web series to watch over the weekend  Livemint",
       "image": "https://picsum.photos/seed/668/640/360",
       "publishedAt": "2026-03-04T08:00:00.000Z",
-      "titleTe": "ఈ వారం OTT విడుదలలు: కొత్త తమిళ, తెలుగు, మ‌ల‌యాళ, కన్నడ సినిమాలు",
-      "summaryEn": "This week's OTT releases include new Tamil, Telugu, Malayalam, and Kannada films and web series.",
-      "summaryTe": "ఈ వారం OTT విడుదలల్లో కొత్త తమిళ, తెలుగు, మలయాళ, మరియు కన్నడ సినిమాలు మరియు వెబ్ సిరీస్‌లు ఉన్నాయి. వీటిని వీక్షించటం ద్వారా వినోదం పొందండి.",
-      "relevanceScore": 7,
-      "tags": [
-        "OTT",
-        "Movies"
-      ],
-      "processedAt": "2027-01-02T09:29:20.937Z"
+      "titleTe": "OTT releases this week: New Tamil, Telugu, Malayalam, Kannada movies, web series to watch over the weekend - Livemint",
+      "summaryEn": "OTT releases this week: New Tamil, Telugu, Malayalam, Kannada movies, web series to watch over the weekend  Livemint",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.473Z"
+    },
+    {
+      "sourceId": "gn-mahesh-babu",
+      "sourceName": "Google News — Mahesh Babu",
+      "category": "entertainment",
+      "language": "en",
+      "title": "SSMB29 Is ‘Varanasi’: Check Out The First Glimpse Of Mahesh Babu Riding Nandi With A Trishul - MensXP",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRGtaYkNWTkJNVzhXeHdoS3Zhd3JERktrN1FvWlBGSmk5Ri1WTVNmemZTSGJNVUFZNnVER1lkMTZmQW92S1NOa2cyMmZjQ2RyNTRQZm1OemZDT3dxbURJS21BZzc4T2VWajEyRml1aEJrd1BwRDJ5TGh6bzM4MDhROWNsM1YyWUw3U1NXNHJRdldKU2xTUWFQcVQ1ZGluU0x1R1AwYUhYLWxyUXhiSmFWV3FJUmVCVC1aQjFrd1pvUXQzMXVLNEQ5TGVEV3lWZGwy0gHWAUFVX3lxTE1zM0Nzb0VDSlkzanFKX3Qyd0N6NkNFcXZ3YjRBdHRCRjNxWkVTUXluY0FTZTVrSUdac0szU01nRmV0REVxTWxXSnp3T2MwTTJNQkpKcjFEc2pLUTBldUNlWnEwRC1RT19GRmJ4ekxXeFBUYS00bVBMcWR1Y2hLQXhfQ3RMNnlieElxMGJTaktsZWZLZWtTUlRJZjlGaTdfWTVpb2o0U3ZaZzM5UTJMSWtwQUhZYnpfUE5KdWRSbEFzTFhaSjZSX04tTU51MjFmNUVwbUM4U3c?oc=5",
+      "realLink": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRGtaYkNWTkJNVzhXeHdoS3Zhd3JERktrN1FvWlBGSmk5Ri1WTVNmemZTSGJNVUFZNnVER1lkMTZmQW92S1NOa2cyMmZjQ2RyNTRQZm1OemZDT3dxbURJS21BZzc4T2VWajEyRml1aEJrd1BwRDJ5TGh6bzM4MDhROWNsM1YyWUw3U1NXNHJRdldKU2xTUWFQcVQ1ZGluU0x1R1AwYUhYLWxyUXhiSmFWV3FJUmVCVC1aQjFrd1pvUXQzMXVLNEQ5TGVEV3lWZGwy0gHWAUFVX3lxTE1zM0Nzb0VDSlkzanFKX3Qyd0N6NkNFcXZ3YjRBdHRCRjNxWkVTUXluY0FTZTVrSUdac0szU01nRmV0REVxTWxXSnp3T2MwTTJNQkpKcjFEc2pLUTBldUNlWnEwRC1RT19GRmJ4ekxXeFBUYS00bVBMcWR1Y2hLQXhfQ3RMNnlieElxMGJTaktsZWZLZWtTUlRJZjlGaTdfWTVpb2o0U3ZaZzM5UTJMSWtwQUhZYnpfUE5KdWRSbEFzTFhaSjZSX04tTU51MjFmNUVwbUM4U3c?oc=5",
+      "summary": "SSMB29 Is ‘Varanasi’: Check Out The First Glimpse Of Mahesh Babu Riding Nandi With A Trishul  MensXP",
+      "image": "https://picsum.photos/seed/130/640/360",
+      "publishedAt": "2025-11-15T08:00:00.000Z",
+      "titleTe": "SSMB29 Is ‘Varanasi’: Check Out The First Glimpse Of Mahesh Babu Riding Nandi With A Trishul - MensXP",
+      "summaryEn": "SSMB29 Is ‘Varanasi’: Check Out The First Glimpse Of Mahesh Babu Riding Nandi With A Trishul  MensXP",
+      "summaryTe": "",
+      "relevanceScore": 5,
+      "tags": [],
+      "processedAt": "2027-01-02T19:02:10.473Z"
     }
   ]
 }
